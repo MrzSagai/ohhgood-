@@ -2,13 +2,13 @@
   {
     "id": "maxgear-mesh-3pack",
     "brand": "MaxGear",
-    "name": "Mesh Pen Holder , 3 Pack Black",
+    "name": "Mesh Pen Holder, 3 Pack Black",
     "category": "tidy",
-    "description": "Premium mesh metal pencil holders with non-slip EVA pad. 3.7\" tall, round, for desk organization.",
+    "description": "Pens have a way of migrating across a desk until the one you need is never where you left it. This set of three round mesh metal holders gives writing tools, scissors, and small desk bits a fixed home, so the surface around your keyboard stays clear and everything is visible at a glance. Each holder stands about 3.7 inches tall and sits on a non-slip EVA pad that keeps it from sliding or scratching the desktop. The open mesh design means you can see what is inside without digging, and dust does not collect the way it does in a solid cup. Because there are three, you can keep one by the monitor, one near a notebook, and one for chargers or makeup brushes. It suits home offices, study desks, and craft corners. Note: mesh holders are best for pens and slim tools; very heavy items are happier in a weighted organizer.",
     "benefits": [
-      "3 pack, mesh metal",
-      "Non-slip EVA pad",
-      "3.7\" tall, holds 30+ pens"
+      "Three round mesh holders, about 3.7 inches tall",
+      "Non-slip EVA pads protect the desktop",
+      "Open mesh keeps contents visible at a glance"
     ],
     "image": "assets/maxgear.webp",
     "status": "published",
@@ -17,13 +17,13 @@
   {
     "id": "joyroom-cable-organizer",
     "brand": "JOYROOM",
-    "name": "Magnetic Cable Clips , 9 Pack",
+    "name": "Magnetic Cable Clips, 9 Pack",
     "category": "tidy",
-    "description": "Magnetic cable clips designed to keep charging cables organized on a desk or nightstand.",
+    "description": "Charging cables love to slide off the back of the desk the moment you unplug your phone. These magnetic cable clips hold the end of each cable in place on your desk or nightstand, so it is exactly where you expect it when you reach for it in the dark or between meetings. The pack includes nine clips, enough for a phone, tablet, earbuds, watch, and a few spares, and the magnetic design lets cables snap in and out without threading them through a tight slot. It is a small fix that removes a daily annoyance in home offices, bedside setups, and shared desks. Before buying, check that your cables are a standard thickness; very thick braided or right-angle cables may not sit as neatly in magnetic clips.",
     "benefits": [
-      "9 magnetic cable clips",
-      "Helps keep charging cables within reach",
-      "Useful for desk and nightstand setups"
+      "Nine magnetic clips for desk and nightstand",
+      "Cables snap in and out, no threading",
+      "Keeps charging ends from falling behind furniture"
     ],
     "image": "assets/Joyroom.webp",
     "retailer_url": "https://www.amazon.com/dp/B0CGRQYCPT?tag=ohhgood0c-20",
@@ -32,13 +32,13 @@
   {
     "id": "bagsmart-electronics-organizer",
     "brand": "BAGSMART",
-    "name": "Electronics Organizer Travel Case , 17 Compartments",
+    "name": "Electronics Organizer Travel Case, 17 Compartments",
     "category": "tidy",
-    "description": "A double-layer electronics pouch for organizing cables, chargers, adapters and other small tech accessories.",
+    "description": "Loose chargers, adapters, and cables turn any bag into a tangle you have to excavate at the airport. This double-layer electronics organizer gives small tech a compartment of its own, with 17 storage spots for cables, chargers, adapters, earbuds, and similar accessories, so you can see everything at once instead of emptying your backpack. The compact, travel-friendly format slips into a carry-on, tote, or desk drawer, and it works just as well at home for the drawer of spare cables everyone seems to own. It suits frequent travelers, remote workers who move between desks, and anyone tired of buying replacement chargers they already own. Note: it is sized for small accessories, not full-size laptops or bulky power bricks, so check your largest charger against the listing dimensions.",
     "benefits": [
-      "17 storage compartments",
-      "Double-layer organizer design",
-      "Compact travel-friendly format"
+      "17 compartments across a double-layer layout",
+      "Made for cables, chargers, and small adapters",
+      "Compact enough for carry-on or desk drawer"
     ],
     "image": "assets/Bagsmart.webp",
     "status": "published",
@@ -49,11 +49,11 @@
     "brand": "KEEGH",
     "name": "16-Inch Under Desk Cable Management Tray, 2-Pack",
     "category": "tidy",
-    "description": "A pair of black 16-inch metal cable trays that mount beneath a desk with no-drill clamps or screws, keeping power strips and cables organized.",
+    "description": "A power strip and a nest of cables on the floor makes a desk area look unfinished and collects dust you can never quite reach. This pair of 16-inch metal trays mounts underneath the desk to lift power strips and cords out of sight, with routing holes that keep cables organized instead of bunched in one corner. You can install them with no-drill clamps if you rent or share the desk, or use screws for a more permanent setup. Two trays mean one for the power strip and one for chargers and adapters, or coverage across a wider desk. It suits home offices and gaming setups alike. Before buying, measure your desk edge and check the clamp fits its thickness, and leave a little slack in cables that move with a standing desk.",
     "benefits": [
-      "Two 16-inch metal cable trays",
-      "No-drill clamp or screw mounting",
-      "Cable routing holes to keep cords organized"
+      "Two 16-inch metal under-desk trays",
+      "No-drill clamp or screw mounting options",
+      "Routing holes keep cords separated and tidy"
     ],
     "image": "assets/yecaye.webp",
     "status": "published",
@@ -62,13 +62,13 @@
   {
     "id": "nuvograin-laptop-stand",
     "brand": "Nuvograin",
-    "name": "Adjustable Vertical Laptop Stand , Walnut",
+    "name": "Adjustable Vertical Laptop Stand, Walnut",
     "category": "tidy",
-    "description": "Faceted diamond-cut walnut vertical laptop stand, adjustable width, saves desk space.",
+    "description": "A closed laptop lying flat eats a surprising amount of desk, especially next to a monitor and keyboard. This vertical stand stores the laptop upright on its edge, returning that footprint to your notebook, coffee, or simply empty space. The faceted, diamond-cut walnut design looks more like a desk object than office equipment, and the adjustable width means it can be set to grip your laptop securely rather than forcing a one-size slot. It suits docked setups where the laptop stays closed while you work on an external screen, and small desks where every inch counts. Note: vertical storage works best when the laptop is closed and connected to a dock or hub; if you open and close it many times a day, a flat stand may be more convenient.",
     "benefits": [
-      "Faceted diamond-cut walnut",
-      "Adjustable width",
-      "Vertical, saves desk space"
+      "Stores a closed laptop upright to save desk space",
+      "Adjustable width for a secure fit",
+      "Faceted walnut design that suits a calm desk"
     ],
     "image": "assets/nuvograin.webp",
     "status": "published",
@@ -79,11 +79,11 @@
     "brand": "Lamicall",
     "name": "Adjustable Cell Phone Stand - A-Black",
     "category": "tidy",
-    "description": "Adjustable cell phone stand, stable aluminum, for desk.",
+    "description": "Propping a phone against a mug works until it slides flat mid-video-call. This adjustable aluminum stand holds a phone (and, per the listing, a tablet) at a stable angle on the desk, which makes it handy for calls, recipes, reference notes, or keeping notifications in view without picking the device up. The aluminum build feels steadier than flimsy plastic stands, and the adjustable angle lets you tilt for glare or for a better camera height. It suits desks, kitchen counters, and bedside tables. Before buying, check the listing for the device sizes and thickness it supports, especially if you use a thick case; stands like this grip best with standard cases.",
     "benefits": [
-      "Adjustable angle",
-      "Stable aluminum",
-      "For phone + tablet"
+      "Adjustable viewing angle for calls and video",
+      "Stable aluminum construction",
+      "Sized for phones and tablets per the listing"
     ],
     "image": "assets/Lamicall.webp",
     "status": "published",
@@ -94,11 +94,11 @@
     "brand": "OXO",
     "name": "Sweep & Swipe Laptop Cleaner - White",
     "category": "tidy",
-    "description": "OXO Good Grips Sweep & Swipe laptop cleaner for screen and keyboard.",
+    "description": "Crumbs in the keyboard and smudges on the screen are small things that make a workspace feel grubby. This two-in-one cleaner pairs a retractable brush for sweeping debris out of keyboard gaps with a soft swipe pad for the screen, so one small tool covers the two jobs you actually do. The brush retracts to stay clean in a drawer or laptop bag, which makes it easy to keep within reach instead of hunting for compressed air and a cloth. It suits anyone who eats at their desk, travels with a laptop, or shares a computer. Note: it is for light, regular cleaning; sticky spills and deep grime still need a proper damp-cloth clean, and you should follow your laptop maker's guidance for screens.",
     "benefits": [
-      "Sweep + swipe 2-in-1",
-      "Retractable brush",
-      "For laptop screen"
+      "Brush and swipe pad in one retractable tool",
+      "Brush reaches between keyboard keys",
+      "Compact enough for a drawer or laptop bag"
     ],
     "image": "assets/Oxodesk.webp",
     "status": "published",
@@ -107,13 +107,13 @@
   {
     "id": "yecaye-cable-tray-all-metal",
     "brand": "YECAYE",
-    "name": "All-Metal Under Desk Cable Management Tray , Clamp Mount",
+    "name": "All-Metal Under Desk Cable Management Tray, Clamp Mount",
     "category": "tidy",
-    "description": "A two-tray all-metal cable management system that clamps to the desk without drilling.",
+    "description": "If the cables under your desk have become a visible thicket, an under-desk tray is the tidiest way to hide them without permanent changes. This all-metal system uses two trays and four clamps that grip the desk edge, so there is no drilling — a relief for renters and anyone who rearranges often. The listing notes it fits desks roughly 0.4 to 2.3 inches thick, which covers most standard desktops. Two trays let you separate the power strip from chargers and keep heavier adapters from dragging everything down. It suits home offices, standing desks, and shared workspaces. Before buying, measure your desk thickness and check there is clearance underneath for the trays plus your power strip, especially near drawers or a desk frame.",
     "benefits": [
-      "Two metal cable trays",
-      "Four desk clamps included",
-      "Fits desks approximately 0.4–2.3 inches thick"
+      "Two all-metal trays with four clamps included",
+      "Clamp mounting, no drilling required",
+      "Fits desks about 0.4–2.3 inches thick"
     ],
     "image": "assets/yecaye-metal.webp",
     "status": "published",
@@ -124,11 +124,11 @@
     "brand": "S & C Living",
     "name": "Bamboo Drawer Dividers - 4-Pack Adjustable",
     "category": "tidy",
-    "description": "Adjustable bamboo drawer dividers, 4-pack, with felt pads and slot adjust.",
+    "description": "A junk drawer is usually just a drawer without boundaries: utensils, batteries, and tape all sliding into one pile. These adjustable bamboo dividers split a drawer into sections you can resize as contents change, which works for kitchen utensils, office supplies, socks, or bathroom bits. The set includes four dividers with felt pads, which help them stay put and protect the drawer surface, and the slot adjustment lets you set the length to your drawer instead of settling for a fixed tray size. Bamboo keeps the look warm rather than plasticky. It suits kitchens, desks, and dressers. Before buying, measure the inside height and depth of your drawer; dividers only work well when they fit snugly front to back.",
     "benefits": [
-      "4 pack, adjustable",
-      "Bamboo, felt pads",
-      "For drawer organization"
+      "Four adjustable bamboo dividers in the set",
+      "Felt pads help grip and protect drawers",
+      "Resize sections for kitchen, desk, or dresser"
     ],
     "image": "assets/bamboo-dividers.webp",
     "status": "published",
@@ -137,13 +137,13 @@
   {
     "id": "dawntrees-felt-desk-mat",
     "brand": "DAWNTREES",
-    "name": "Felt Desk Mat , 36 × 12 Inches",
+    "name": "Felt Desk Mat, 36 × 12 Inches",
     "category": "tidy",
-    "description": "A dark gray felt desk mat that adds a soft work surface and helps protect the desktop.",
+    "description": "A bare desktop is cold, a little echoey under a keyboard, and shows every scratch. This dark gray felt mat, 36 by 12 inches, lays a soft work surface across the front of the desk for your keyboard, mouse, and wrists, and helps protect the desktop underneath from everyday wear. At about 3 mm thick it stays flat and low-profile rather than feeling like a pad you have to climb onto, and felt naturally quiets the clatter of typing and setting down a mug. The long, narrow shape suits keyboard-and-mouse setups without covering the whole desk. Note: felt can pick up lint and crumbs, so expect an occasional shake-out or lint-roll; check the 36-inch width against your desk and monitor stand before buying.",
     "benefits": [
-      "36 × 12-inch size",
-      "About 3 mm thick",
-      "Soft felt surface for everyday desk use"
+      "36 × 12 inches, about 3 mm thick",
+      "Soft felt surface quiets typing and protects the desk",
+      "Low-profile mat for keyboard and mouse area"
     ],
     "image": "assets/dawntrees.webp",
     "status": "published",
@@ -167,7 +167,7 @@
   {
     "id": "rocdeer-bamboo-monitor-shelf",
     "brand": "ROCDEER",
-    "name": "Underneath Desk Shelf , Natural Finish",
+    "name": "Underneath Desk Shelf, Natural Finish",
     "category": "tidy",
     "description": "An under-desk shelf designed to add a convenient storage surface beneath the desktop.",
     "benefits": [
@@ -197,7 +197,7 @@
   {
     "id": "amber-sandalwood-candle",
     "brand": "",
-    "name": "Amber & Sandalwood Scented Candle , 16 oz",
+    "name": "Amber & Sandalwood Scented Candle, 16 oz",
     "category": "cozy",
     "description": "A large 16-ounce jar candle with an amber and sandalwood fragrance profile.",
     "benefits": [
@@ -212,7 +212,7 @@
   {
     "id": "mind-design-purpose-planner",
     "brand": "Mind Design",
-    "name": "Purpose Planner , Solid Walnut Holder",
+    "name": "Purpose Planner, Solid Walnut Holder",
     "category": "ritual",
     "description": "Analog system with 120 Today cards and walnut tray that holds the stack.",
     "benefits": [
@@ -272,7 +272,7 @@
   {
     "id": "manly-indulgence-black-sandalwood-candle",
     "brand": "Manly Indulgence",
-    "name": "Black Sandalwood Scented Candle , 15 oz",
+    "name": "Black Sandalwood Scented Candle, 15 oz",
     "category": "cozy",
     "description": "A 15-ounce black sandalwood candle made with a soy-blend wax and a wood wick.",
     "benefits": [
@@ -287,7 +287,7 @@
   {
     "id": "sand-fog-vanilla-sandalwood-candle",
     "brand": "Sand + Fog",
-    "name": "Vanilla Sandalwood Candle , 12 oz",
+    "name": "Vanilla Sandalwood Candle, 12 oz",
     "category": "cozy",
     "description": "A 12-ounce glass-jar candle with vanilla sandalwood fragrance and two cotton wicks.",
     "benefits": [
@@ -302,7 +302,7 @@
   {
     "id": "candeldo-candle-warmer-amber",
     "brand": "Candeldo",
-    "name": "Candle Warmer Lamp with Timer , Amber",
+    "name": "Candle Warmer Lamp with Timer, Amber",
     "category": "cozy",
     "description": "An amber candle warmer lamp intended to warm jar candles without an open flame.",
     "benefits": [
@@ -317,7 +317,7 @@
   {
     "id": "funistree-flower-candle-warmer",
     "brand": "Funistree",
-    "name": "Flower Candle Warmer Lamp , Timer and Dimmer",
+    "name": "Flower Candle Warmer Lamp, Timer and Dimmer",
     "category": "cozy",
     "description": "A flower-style candle warmer lamp with adjustable height, dimming and timer settings.",
     "benefits": [
@@ -407,7 +407,7 @@
   {
     "id": "zicoto-reading-journal",
     "brand": "ZICOTO",
-    "name": "Beautiful Reading Journal , Linen Hardcover",
+    "name": "Beautiful Reading Journal, Linen Hardcover",
     "category": "ritual",
     "description": "A linen hardcover reading journal with dedicated sections for tracking books and reading goals.",
     "benefits": [
@@ -437,7 +437,7 @@
   {
     "id": "linen-reading-journal-120",
     "brand": "",
-    "name": "Linen-Bound Reading Journal , 120 Pages",
+    "name": "Linen-Bound Reading Journal, 120 Pages",
     "category": "ritual",
     "description": "A linen-bound reading journal with 120 pages for recording books and reading notes.",
     "benefits": [
@@ -467,7 +467,7 @@
   {
     "id": "tazo-calm-chamomile-tea",
     "brand": "TAZO",
-    "name": "Calm Chamomile Herbal Tea , 16 Bags",
+    "name": "Calm Chamomile Herbal Tea, 16 Bags",
     "category": "ritual",
     "description": "A caffeine-free herbal tea blend featuring chamomile and complementary botanicals.",
     "benefits": [
@@ -482,7 +482,7 @@
   {
     "id": "vahdam-turmeric-ginger-tea",
     "brand": "VAHDAM",
-    "name": "Organic Turmeric Ginger Herbal Tea , 100 Bags",
+    "name": "Organic Turmeric Ginger Herbal Tea, 100 Bags",
     "category": "ritual",
     "description": "A caffeine-free herbal tea made with turmeric and ginger in pyramid tea bags.",
     "benefits": [
@@ -512,7 +512,7 @@
   {
     "id": "ziozertt-adjustable-plant-stand",
     "brand": "ZIOZERTT",
-    "name": "Adjustable Indoor Plant Stand , 2 Pack",
+    "name": "Adjustable Indoor Plant Stand, 2 Pack",
     "category": "green",
     "description": "A two-pack of adjustable indoor plant stands in a walnut-look bamboo finish.",
     "benefits": [
@@ -557,7 +557,7 @@
   {
     "id": "artificial-monstera-plant",
     "brand": "",
-    "name": "Artificial Monstera Deliciosa Plant",
+    "name": "Artificial Monstera Deliciosa Plant, 7FT Floor Plant in Black Pot",
     "category": "green",
     "description": "An artificial Monstera-style plant for adding greenery without live-plant care.",
     "benefits": [
@@ -572,7 +572,7 @@
   {
     "id": "faux-tree-monstera",
     "brand": "",
-    "name": "Artificial Faux Monstera Tree",
+    "name": "Artificial Faux Monstera Tree in Pot",
     "category": "green",
     "description": "An artificial Monstera-style tree for decorative indoor greenery.",
     "benefits": [
