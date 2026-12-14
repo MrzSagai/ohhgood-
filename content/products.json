@@ -415,7 +415,7 @@
       "Reading logs and book lists",
       "Ribbon bookmarks and index"
     ],
-    "image": "assets/journal-linen.webp.svg",
+    "image": "assets/zicoto-reading-journal.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0D9KNQV32?tag=ohhgood0c-20"
   },
@@ -430,7 +430,7 @@
       "Lay-flat binding",
       "For notes and journaling"
     ],
-    "image": "assets/journal-linen.webp.svg",
+    "image": "assets/ipoul-hardcover-journal.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0H7WC2T14?tag=ohhgood0c-20"
   },
@@ -445,7 +445,7 @@
       "120 pages",
       "For reading notes and logs"
     ],
-    "image": "assets/journal-linen.webp.svg",
+    "image": "assets/linen-reading-journal-120.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0CDMVDKKG?tag=ohhgood0c-20"
   },
@@ -460,7 +460,7 @@
       "Minimal aesthetic",
       "For notes and journaling"
     ],
-    "image": "assets/journal-linen.webp.svg",
+    "image": "assets/portage-aesthetic-notebook.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0CWLV3RCQ?tag=ohhgood0c-20"
   },
@@ -475,7 +475,7 @@
       "Caffeine-free herbal blend",
       "Chamomile-forward flavor"
     ],
-    "image": "assets/tea-ritual.webp.svg",
+    "image": "assets/tazo-calm-chamomile-tea.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0CJLZJ4MJ?tag=ohhgood0c-20"
   },
@@ -490,7 +490,7 @@
       "Organic turmeric and ginger",
       "Caffeine-free"
     ],
-    "image": "assets/tea-ritual.webp.svg",
+    "image": "assets/vahdam-turmeric-ginger-tea.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B07RGK5QKZ?tag=ohhgood0c-20"
   },
@@ -505,7 +505,7 @@
       "Chamomile and lavender blend",
       "For a caffeine-free tea routine"
     ],
-    "image": "assets/tea-ritual.webp.svg",
+    "image": "assets/traditional-medicinals-chamomile-lavender.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0CWMZ47FV?tag=ohhgood0c-20"
   },
@@ -520,7 +520,7 @@
       "Adjustable fit for 8–12-inch pots",
       "Bamboo construction"
     ],
-    "image": "assets/planter-set.webp.svg",
+    "image": "assets/ziozertt-adjustable-plant-stand.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0F6MWQHCM?tag=ohhgood0c-20"
   },
@@ -535,7 +535,7 @@
       "Plant display stand",
       "For indoor plant styling"
     ],
-    "image": "assets/planter-set.webp.svg",
+    "image": "assets/fox-fern-plant-stand.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B07D7JF39Q?tag=ohhgood0c-20"
   },
@@ -550,7 +550,7 @@
       "Monstera deliciosa",
       "For indoor plant collections"
     ],
-    "image": "assets/monstera.webp.svg",
+    "image": "assets/wemonakaik-live-monstera.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B07TJGDF2Q?tag=ohhgood0c-20"
   },
@@ -565,7 +565,7 @@
       "Monstera-inspired foliage",
       "No watering required"
     ],
-    "image": "assets/monstera.webp.svg",
+    "image": "assets/artificial-monstera-plant.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0H7XBJLGH?tag=ohhgood0c-20"
   },
@@ -580,7 +580,7 @@
       "Monstera-inspired foliage",
       "For indoor decor"
     ],
-    "image": "assets/monstera.webp.svg",
+    "image": "assets/faux-tree-monstera.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0943W2VZM?tag=ohhgood0c-20"
   },
@@ -595,7 +595,7 @@
       "Monstera-inspired leaves",
       "No plant care required"
     ],
-    "image": "assets/monstera.webp.svg",
+    "image": "assets/hollyone-artificial-monstera.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0CQXDRZ9G?tag=ohhgood0c-20"
   }
