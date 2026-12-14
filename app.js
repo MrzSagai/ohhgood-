@@ -11,7 +11,7 @@ function safeImagePath(value) {
 function isValidProduct(product) {
   return product && typeof product === "object" &&
     typeof product.id === "string" && /^[a-z0-9-]+$/.test(product.id) &&
-    typeof product.brand === "string" && product.brand.trim() &&
+    typeof product.brand === "string" &&
     typeof product.name === "string" && product.name.trim() &&
     VALID_CATEGORIES.has(product.category) &&
     typeof product.description === "string" && safeImagePath(product.image) !== "";
@@ -65,7 +65,7 @@ function renderGrid() {
     imageWrap.append(image, catPeek);
     const name = document.createElement("span");
     name.className = "product-name";
-    name.textContent = product.brand + " " + product.name;
+    name.textContent = [product.brand,product.name].filter(Boolean).join(" ");
     const category = document.createElement("small");
     category.className = "product-cat";
     category.textContent = CATEGORY_LABELS[product.category];
