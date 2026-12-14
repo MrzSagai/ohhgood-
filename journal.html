@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="/styles.css">
 <script>
 !function(e){if(!window.pintrk){window.pintrk=function(){window.pintrk.queue.push(Array.prototype.slice.call(arguments))};var n=window.pintrk;n.queue=[],n.version="3.0";var t=document.createElement("script");t.async=!0;t.src=e;var r=document.getElementsByTagName("script")[0];r.parentNode.insertBefore(t,r)}}("https://s.pinimg.com/ct/core.js");
 pintrk('load','2613721244798');
@@ -28,7 +28,62 @@ pintrk('page');
   .journal-link-list li{margin:0 0 22px;line-height:1.6}
   .journal-link-list a{color:#0b57d0;font-weight:700;text-decoration:underline;text-underline-offset:3px}
   .journal-link-list a:hover{color:#000;text-decoration-thickness:2px}
+  .journal-header{background:var(--panel);border-bottom:1px solid var(--line)}
+  .journal-header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+  .journal-header nav{display:flex;gap:22px;font-weight:700;font-size:14px}
+  .journal-header nav a:hover{text-decoration:underline;text-underline-offset:3px}
+  #article-summary{font-size:19px;line-height:1.65;color:var(--muted);margin:0 0 8px}
+  #article-date{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--muted);margin:0 0 6px}
+  #article-body{font-size:17px;line-height:1.75}
+  #article-body p{margin:0 0 20px}
+  #article-body h2{font-size:28px;line-height:1.2;margin:38px 0 14px}
+  #article-body h3{font-size:21px;line-height:1.25;margin:30px 0 12px}
+  #article-body ul,#article-body ol{margin:0 0 20px;padding-left:22px}
+  #article-body li{margin:0 0 8px}
+  #article-body a{color:#0b57d0;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  #article-body blockquote{margin:0 0 20px;padding:4px 0 4px 18px;border-left:3px solid var(--accent);color:var(--muted)}
+  .journal-back{display:inline-block;margin-top:48px;font-weight:800;font-size:14px}
+  .journal-back:hover{text-decoration:underline;text-underline-offset:3px}
+  .journal-footer{border-top:1px solid var(--line);background:var(--panel)}
+  .journal-footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:25px 0}
+  .journal-footer p{margin:0;color:var(--muted);font-size:12px}
+  .journal-footer nav{display:flex;gap:20px;font-size:13px;font-weight:700}
+  .journal-footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 </style>
+</head>
+<body>
+<header class="journal-header">
+  <div class="container journal-header-inner">
+    <a href="/" class="logo" aria-label="Ohhgood! home"><span class="brand-logo-parts" aria-hidden="true"><img class="brand-cat-head" src="/assets/logo-cat-head.png" alt="" width="72" height="72" decoding="async"><img class="brand-wordmark" src="/assets/logo-wordmark.png" alt="" width="240" height="72" decoding="async"></span></a>
+    <nav aria-label="Primary">
+      <a href="/#categories">Categories</a>
+      <a href="/#featured">Finds</a>
+      <a href="/journal">Journal</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <article class="journal-article container">
+    <p class="eyebrow">GOOD JOURNAL</p>
+    <h1 id="article-title">Good Journal</h1>
+    <p id="article-summary">Thoughtful tips and little discoveries from Ohhgood!</p>
+    <div id="article-cover"></div>
+    <div id="article-body"><p>Loading stories…</p></div>
+    <a class="journal-back" href="/#journal">← Back to the Journal</a>
+  </article>
+</main>
+<footer class="journal-footer">
+  <div class="container journal-footer-inner">
+    <p>Independent discoveries. No pressure, no made-up ratings.</p>
+    <nav aria-label="Legal and contact">
+      <a href="/standards.html">Editorial standards &amp; disclosures ↗</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <p>© <span id="year"></span> Ohhgood!</p>
+  </div>
+</footer>
 <script>
 "use strict";
 const safeSlug=(value)=>/^[a-z0-9-]+$/.test(value||"");
@@ -53,14 +108,30 @@ function appendSafeRichText(target,source){
  const plain=parsed.body.textContent||source;
  plain.split(/\n\s*\n/).map((part)=>part.trim()).filter(Boolean).forEach((part)=>addTextBlock(target,"p",part));
 }
+function renderArticleList(body,list){
+ const published=list.filter((article)=>article&&article.status==="published"&&safeSlug(article.slug)&&typeof article.title==="string").slice().reverse();
+ body.replaceChildren();
+ if(!published.length){addTextBlock(body,"p","New stories are on their way. Please check back soon.");return;}
+ const ul=document.createElement("ul");ul.className="journal-link-list";
+ published.forEach((article)=>{
+  const li=document.createElement("li");
+  const link=document.createElement("a");link.href="/journal?slug="+encodeURIComponent(article.slug);link.textContent=article.title+" →";
+  li.appendChild(link);
+  if(typeof article.summary==="string"&&article.summary){const p=document.createElement("p");p.style.margin="4px 0 0";p.textContent=article.summary;li.appendChild(p);}
+  ul.appendChild(li);
+ });
+ body.appendChild(ul);
+}
 (async()=>{
  const title=document.getElementById("article-title"),summary=document.getElementById("article-summary"),body=document.getElementById("article-body"),cover=document.getElementById("article-cover");
- const slug=new URLSearchParams(location.search).get("slug")||"";if(!slug)return;
- if(!safeSlug(slug)){setMeta('meta[name="robots"]',"content","no"+"index,follow");title.textContent="Story not found.";summary.textContent="";body.textContent="The story you are looking for could not be found.";return;}
+ const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
+ const slug=new URLSearchParams(location.search).get("slug")||"";
+ if(slug&&!safeSlug(slug)){setMeta('meta[name="robots"]',"content","no"+"index,follow");title.textContent="Story not found.";summary.textContent="";body.textContent="The story you are looking for could not be found.";return;}
  try{
-  const response=await fetch("content/articles.json",{headers:{Accept:"application/json"}});
+  const response=await fetch("/content/articles.json",{headers:{Accept:"application/json"}});
   if(!response.ok)throw new Error("Journal data request failed ("+response.status+").");
   const list=await response.json();if(!Array.isArray(list))throw new Error("Invalid journal data.");
+  if(!slug){title.textContent="Good Journal";summary.textContent="Ideas, tips and little discoveries for calmer everyday living.";renderArticleList(body,list);return;}
   const item=list.find((article)=>article&&article.status==="published"&&article.slug===slug&&typeof article.title==="string");
   if(!item){setMeta('meta[name="robots"]',"content","no"+"index,follow");title.textContent="Story not found.";summary.textContent="";body.textContent="The story you are looking for could not be found.";return;}
   title.textContent=item.title;summary.textContent=typeof item.summary==="string"?item.summary:"";
@@ -72,13 +143,14 @@ function appendSafeRichText(target,source){
   setMeta('meta[property="og:description"]',"content",(item.summary||"").slice(0,200));
   setMeta('meta[property="og:url"]',"content",canonicalURL);
   cover.replaceChildren();
+  let coverURL="";
   if(typeof item.cover_image==="string"){
    const local=/^\/?assets\/[a-zA-Z0-9_./% -]+$/.test(item.cover_image)&&!item.cover_image.includes("..");
    const unsplash=/^https:\/\/images\.unsplash\.com\/photo-[a-zA-Z0-9-]+(?:\?|$)/.test(item.cover_image);
-   if(local||unsplash){const image=document.createElement("img");image.src=item.cover_image;image.alt="";image.className="article-cover-photo";image.loading="lazy";image.decoding="async";cover.appendChild(image);}
+   if(local||unsplash){coverURL=local?(item.cover_image.startsWith("/")?item.cover_image:"/"+item.cover_image):item.cover_image;const image=document.createElement("img");image.src=coverURL;image.alt="";image.className="article-cover-photo";image.loading="lazy";image.decoding="async";cover.appendChild(image);}
   }
   body.replaceChildren();appendSafeRichText(body,typeof item.body==="string"?item.body:"");
-  const schema={"@context":"https://schema.org","@type":"Article","headline":item.title,"description":item.summary||"","mainEntityOfPage":canonicalURL,...(item.cover_image?{"image":item.cover_image}:{}),...(item.published_at?{"datePublished":item.published_at}:{}),...(item.updated_at?{"dateModified":item.updated_at}:{}),"author":{"@type":"Organization","name":"Ohhgood!"},"publisher":{"@type":"Organization","name":"Ohhgood!","url":"https://ohhgood.store/","logo":{"@type":"ImageObject","url":"https://ohhgood.store/assets/logo-tagline.webp"}}};
+  const schema={"@context":"https://schema.org","@type":"Article","headline":item.title,"description":item.summary||"","mainEntityOfPage":canonicalURL,...(coverURL?{"image":new URL(coverURL,location.origin).href}:{}),...(item.published_at?{"datePublished":item.published_at}:{}),...(item.updated_at?{"dateModified":item.updated_at}:{}),"author":{"@type":"Organization","name":"Ohhgood!"},"publisher":{"@type":"Organization","name":"Ohhgood!","url":"https://ohhgood.store/","logo":{"@type":"ImageObject","url":"https://ohhgood.store/assets/logo-tagline.webp"}}};
   let dateEl=document.getElementById("article-date");if(!dateEl&&summary&&summary.parentNode){dateEl=document.createElement("p");dateEl.id="article-date";summary.parentNode.insertBefore(dateEl,summary);}if(dateEl&&(item.updated_at||item.published_at)){const d=new Date(item.updated_at||item.published_at);if(!isNaN(d))dateEl.textContent=(item.updated_at?"Updated ":"Published ")+d.toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});}
   const jsonLd=document.createElement("script");jsonLd.type="application/ld+json";jsonLd.textContent=JSON.stringify(schema);document.head.appendChild(jsonLd);
  }catch(error){console.error("Ohhgood! journal story could not be loaded:",error);title.textContent="Unable to load this story.";summary.textContent="";body.textContent="Please refresh in a moment.";}
