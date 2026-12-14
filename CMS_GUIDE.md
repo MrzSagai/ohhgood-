@@ -11,9 +11,16 @@
 - The first admin release supports dashboard overview, product and journal lists, search, status filters, add, and edit.
 - Product images can be uploaded directly from Edit Product. Delete, category/settings screens, revision restore, and a visual rich-text editor are not yet included. Use draft status to temporarily unpublish content.
 
+## Current production state (2026-12-15)
+- Live at https://ohhgood.store/ (apex canonical). `www` and `dev` 301-redirect to the apex via Cloudflare Redirect Rules; legacy `/products/*` and `/collections/*` 301 to the homepage via `_redirects`.
+- Catalog: 40 published products across 4 categories (`tidy`, `cozy`, `ritual`, `green`), each with a lifestyle WebP image under `assets/`.
+- Static category landing pages live at `/category/tidy`, `/category/cozy`, `/category/ritual`, `/category/green`.
+- Journal: 5 published articles. Sitemap: 54 URLs, submitted in Google Search Console (domain property).
+- All Amazon retailer links carry affiliate tag `ohhgood0c-20`. Cloudflare Web Analytics is active (automatic setup).
+
 ## Products
 - Product records live in `content/products.json`.
-- The current data file contains 22 records, currently marked `published`.
+- The current data file contains 40 records, all marked `published` (as of 2026-12-15).
 - Only records with `status: "published"` and valid required fields are eligible for the homepage catalog and product detail route.
 - Use exactly one category value: `tidy`, `cozy`, `ritual`, or `green`.
 - Keep `id` unique and stable after publication. Use lowercase letters, numbers, and hyphens.
@@ -27,7 +34,7 @@
 - Only records with `status: "published"` and a unique lowercase slug are shown on the public Journal.
 - Article body content may be plain text or CMS rich-text HTML. The public renderer rebuilds supported text, heading, list, and link elements safely; unsupported markup is discarded.
 - Use HTTPS links and images from approved sources. Verify image usage rights before publication.
-- Published article URLs use `journal.html?slug=your-story-slug`; the sitemap is updated alongside article publication.
+- Published article URLs use `/journal?slug=your-story-slug` (the `.html` form 308-redirects to the clean URL); the sitemap is updated alongside article publication. There are 5 published articles as of 2026-12-15.
 
 ## Before publishing
 1. Preview the changed record on the production site after deployment.

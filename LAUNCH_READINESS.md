@@ -1,4 +1,6 @@
 # Ohhgood! — Launch Readiness V7
+
+> **Status update (2026-12-15): LAUNCHED.** The site is live in production at https://ohhgood.store/ with 40 published products, 5 journal articles, 4 static category pages, and a 54-URL sitemap submitted to Google Search Console. Amazon links carry affiliate tag `ohhgood0c-20` (not the staging `ohhgood-20` below). `www` and `dev` 301-redirect to the apex. The prelaunch checklist below is kept as historical record; its blocking items have been resolved or superseded.
 Updated: 2026-10-24. **Prelaunch planning — not launch authorization.**
 
 ## Completed on `development`
