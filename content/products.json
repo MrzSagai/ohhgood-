@@ -643,5 +643,50 @@
     "image": "assets/hiware-glass-teapot.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B01LZSA84J?tag=ohhgood0c-20"
+  },
+  {
+    "id": "paitin-crochet-bunny-kit",
+    "brand": "PAITIN",
+    "name": "Crochet Kit for Beginners, Bunny Amigurumi",
+    "category": "cozy",
+    "description": "Learning crochet from a pile of separate supplies is where many first projects quietly stop. This beginner kit bundles the yarn, hook, stitch markers, safety eyes, and a printed handbook for one small lop-eared bunny, with step-by-step video tutorials to follow along at your own pace. The finished bunny is palm-sized and soft, the kind of thing that ends up on a desk or a bookshelf rather than in a drawer. It suits a slow evening at home, a first craft night with a friend, or anyone who wants a screen-free project with a clear finish line. Note: amigurumi takes patience in the first rows; the video tutorials help, but expect the first sitting to be about learning the stitches, not finishing.",
+    "benefits": [
+      "Complete kit: yarn, hook, markers, eyes, handbook",
+      "Step-by-step video tutorials for beginners",
+      "Small finished bunny, made in a few sittings"
+    ],
+    "image": "assets/paitin-crochet-bunny-kit.webp",
+    "status": "published",
+    "retailer_url": "https://www.amazon.com/dp/B0GFSJTTF6?tag=ohhgood0c-20"
+  },
+  {
+    "id": "galison-serenity-meow-puzzle",
+    "brand": "Galison",
+    "name": "Serenity Meow 1000-Piece Puzzle",
+    "category": "cozy",
+    "description": "A puzzle in progress on the table does something a screen cannot: it invites people to sit down. Serenity Meow shows two cats nestled among handcrafted textiles and houseplants, illustrated by Olivia Gibbs, in the warm, plant-filled palette that suits a calm corner of the home. The 1000 ribbon-cut pieces finish at 20 by 27 inches, large enough to feel like an achievement and detailed enough to keep a few evenings interesting. It comes in a sturdy matte square box with a printed insert of the image, so it stores and gifts neatly. Note: 1000 pieces is a multi-evening project; if table space is tight, pair it with a roll-up mat so the work can pause without taking over.",
+    "benefits": [
+      "1000 ribbon-cut pieces, finished size 20 x 27 inches",
+      "Two cats among textiles and houseplants, by Olivia Gibbs",
+      "Sturdy square box with printed image insert"
+    ],
+    "image": "assets/galison-serenity-meow-puzzle.webp",
+    "status": "published",
+    "retailer_url": "https://www.amazon.com/dp/0735371466?tag=ohhgood0c-20"
+  },
+  {
+    "id": "nicpro-watercolor-set",
+    "brand": "Nicpro",
+    "name": "Watercolor Paint Set, 24 Colors with Brushes and Paper",
+    "category": "ritual",
+    "description": "Watercolor is forgiving in a way few hobbies are: a wash that goes wrong can become a background, and a page of color swatches counts as practice. This kit puts the whole starting point in one box — 24 tubes of paint (12 ml each), eight synthetic squirrel brushes, a 25-sheet watercolor paper pad, a mixing palette, a color wheel, and a carry bag — so there is no separate supply run before the first page. It suits quiet evenings, journaling spreads that want a painted border, and anyone returning to painting after years away. Note: the included paper is a starter pad; once the habit sticks, heavier cold-pressed paper will take more water without buckling.",
+    "benefits": [
+      "24 paint tubes, 12 ml each, ready to mix",
+      "8 brushes, palette, color wheel, and carry bag included",
+      "25-sheet watercolor paper pad to start immediately"
+    ],
+    "image": "assets/nicpro-watercolor-set.webp",
+    "status": "published",
+    "retailer_url": "https://www.amazon.com/dp/B0822Z8Q5W?tag=ohhgood0c-20"
   }
 ]
