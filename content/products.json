@@ -598,5 +598,50 @@
     "image": "assets/hollyone-artificial-monstera.webp",
     "status": "published",
     "retailer_url": "https://www.amazon.com/dp/B0CQXDRZ9G?tag=ohhgood0c-20"
+  },
+  {
+    "id": "five-minute-journal",
+    "brand": "Intelligent Change",
+    "name": "The Five Minute Journal, Original Daily Gratitude Journal",
+    "category": "ritual",
+    "description": "A blank page at 6 a.m. is a lot to ask. The Five Minute Journal removes the hardest part by asking the same few questions every day: in the morning, what you are grateful for and what would make today good; at night, what went well and what you learned. Each entry takes about five minutes, and the pages are undated, so you can start any day and skip a day without a gap staring back at you. This edition has a linen hardcover with gold foiling, a ribbon bookmark, and roughly six months of daily pages in a portable A5 size (about 5.8 by 8.3 inches). It suits anyone who wants a morning ritual with structure instead of homework. Note: it is a guided journal, not a blank notebook — if you prefer free writing, a plain journal may fit better.",
+    "benefits": [
+      "Guided morning and evening prompts, about five minutes a day",
+      "Undated pages, so you can start or pause anytime",
+      "Linen hardcover with ribbon bookmark, portable A5 size"
+    ],
+    "image": "assets/five-minute-journal.webp",
+    "status": "published",
+    "retailer_url": "https://www.amazon.com/dp/B09G3KYR28?tag=ohhgood0c-20"
+  },
+  {
+    "id": "leuchtturm-pen-loop",
+    "brand": "LEUCHTTURM1917",
+    "name": "Self-Adhesive Pen Loop, Black",
+    "category": "ritual",
+    "description": "The smallest friction in a journaling habit is hunting for a pen. This self-adhesive pen loop from LEUCHTTURM1917 sticks to the inside back cover of a notebook or journal, so your pen travels with the book instead of migrating across the desk. The sturdy elastic loop holds most pens and pencils, from slim fineliners to chunkier fountain pens, and the adhesive base is about 40 by 40 mm, small enough for compact journals. It is a simple, single-purpose accessory: peel, stick, slide the pen in. It suits anyone pairing a daily journal or planner with one favorite pen. Note: it is one loop in black, and the adhesive is meant to stay put, so choose the spot before you commit.",
+    "benefits": [
+      "Self-adhesive base sticks inside a journal or notebook cover",
+      "Sturdy elastic loop fits most pens and pencils",
+      "Compact 40 x 40 mm footprint, classic black"
+    ],
+    "image": "assets/leuchtturm-pen-loop.webp",
+    "status": "published",
+    "retailer_url": "https://www.amazon.com/dp/B002CWMAPW?tag=ohhgood0c-20"
+  },
+  {
+    "id": "hiware-glass-teapot",
+    "brand": "HIWARE",
+    "name": "Glass Teapot with Removable Infuser, 1000ml",
+    "category": "ritual",
+    "description": "Loose-leaf tea is better when you can watch it steep. This HIWARE glass teapot holds 1000 ml, enough for a few generous cups, and its removable stainless steel mesh infuser lifts out when the brew reaches the strength you like, so the last cup is not bitter. The clear borosilicate glass body lets you see the color deepen, the lid fits with or without the infuser in place, and the pot is made to be stovetop safe for gentle reheating. It suits slow mornings, blooming teas, and anyone moving from tea bags to loose leaf. Note: 1000 ml is the maximum fill, so leave a little headroom, and glass still prefers careful handling around hard sinks.",
+    "benefits": [
+      "1000 ml clear glass body, watch the tea steep",
+      "Removable stainless steel mesh infuser for loose leaf and blooming teas",
+      "Lid fits with or without the infuser; stovetop safe"
+    ],
+    "image": "assets/hiware-glass-teapot.webp",
+    "status": "published",
+    "retailer_url": "https://www.amazon.com/dp/B01LZSA84J?tag=ohhgood0c-20"
   }
 ]
