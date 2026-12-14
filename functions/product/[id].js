@@ -10,28 +10,40 @@ function render(product, products, url) {
   const image = safeImage(product.image);
   const category = CATEGORY_LABELS[product.category] || "Find";
   const retailer = (() => { try { const u = new URL(product.retailer_url); return u.protocol === "https:" ? u.href : ""; } catch { return ""; } })();
-  const related = products.filter((p) => p && p.status === "published" && p.category === product.category && p.id !== product.id).slice(0, 4);
+  const STOP = new Set(["with","that","this","your","warm","evening","evenings","calm","small","large","format","keeps","suits","made","easy","pack","inch","inches","size","design","finish","look"]);
+  const tokens = (text) => new Set((String(text || "").toLowerCase().match(/[a-z]{4,}/g) || []).filter((t) => !STOP.has(t)));
+  const myName = tokens([product.brand, product.name].filter(Boolean).join(" "));
+  const myAll = tokens([product.brand, product.name].filter(Boolean).join(" ") + " " + (Array.isArray(product.benefits) ? product.benefits.join(" ") : ""));
+  const related = products.filter((p) => p && p.status === "published" && p.id !== product.id)
+    .map((p) => { const name = tokens([p.brand, p.name].filter(Boolean).join(" ")); const all = tokens([p.brand, p.name].filter(Boolean).join(" ") + " " + (Array.isArray(p.benefits) ? p.benefits.join(" ") : ""));
+      return { p, score: (p.category === product.category ? 2 : 0) + 3 * [...name].filter((t) => myName.has(t)).length + [...all].filter((t) => myAll.has(t)).length }; })
+    .sort((a, b) => b.score - a.score).slice(0, 4).map((x) => x.p);
   const relatedHTML = related.map((p) => {
     const src = safeImage(p.image);
-    return '<a href="/product/' + encodeURIComponent(p.id) + '">' + (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy">' : "") + '<span>' + esc([p.brand, p.name].filter(Boolean).join(" ")) + '</span></a>';
+    return '<a class="product-card" href="/product/' + encodeURIComponent(p.id) + '"><div class="product-image-wrap">' + (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async">' : "") + '</div><span class="product-name">' + esc([p.brand, p.name].filter(Boolean).join(" ")) + '</span><small class="product-cat">' + esc(CATEGORY_LABELS[p.category] || "Find") + '</small></a>';
   }).join("");
   const track = "if(window.gtag){gtag('event','affiliate_click',{product_id:'" + product.id + "',product_name:'" + esc([product.brand, product.name].filter(Boolean).join(" ")).replace(/'/g, "") + "',category:'" + product.category + "'});}if(window.pintrk){pintrk('track','lead',{product_id:'" + product.id + "'});}";
-  const cta = retailer ? '<a class="cta-below-img" href="' + esc(retailer) + '" target="_blank" rel="nofollow sponsored noopener noreferrer" onclick="' + track + '">View at Retailer</a><p class="cta-note">Opens the retailer in a new tab. Check current price, availability, and details before buying.</p>' : '<p class="cta-note">A retailer link has not been verified for this find yet.</p>';
+  const isAmazon = retailer && /(^|\.)amazon\./.test(new URL(retailer).hostname);
+  const ctaLabel = isAmazon ? "Check price on Amazon \u2197" : "Check price at retailer \u2197";
+  const cta = retailer ? '<a class="cta-below-img" href="' + esc(retailer) + '" target="_blank" rel="nofollow sponsored noopener noreferrer" onclick="' + track + '">' + ctaLabel + '</a><p class="cta-note">(Paid link) Price and availability can change \u2014 check ' + (isAmazon ? "Amazon" : "the retailer") + ' for the latest. Opens in a new tab.</p>' : '<p class="cta-note">A retailer link has not been verified for this find yet.</p>';
   const optional = (heading, value) => {
     const items = Array.isArray(value) ? value : (typeof value === "string" ? value.split("\n").filter(Boolean) : []);
     return items.length ? "<h2>" + heading + "</h2><ul>" + list(items) + "</ul>" : "";
   };
   const faq = Array.isArray(product.faq) ? product.faq.filter((f) => f && typeof f.q === "string" && typeof f.a === "string").map((f) => "<h3>" + esc(f.q) + "</h3><p>" + esc(f.a) + "</p>").join("") : "";
-  const body = '<p class="crumb"><a href="/">Home</a> / <a href="/#featured">' + esc(category) + '</a> / ' + esc(product.name) + '</p>' +
+  const categoryHref = CATEGORY_LABELS[product.category] ? "/category/" + product.category : "/#featured";
+  const bestFor = typeof product.best_for === "string" && product.best_for.trim() ? '<div class="box"><h2 style="margin-top:0">Best for</h2><p style="margin:0">' + esc(product.best_for.trim()) + '</p></div>' : "";
+  const body = '<p class="crumb"><a href="/">Home</a> / <a href="' + categoryHref + '">' + esc(category) + '</a> / ' + esc(product.name) + '</p>' +
     '<p class="eyebrow">' + esc(category) + '</p><h1>' + esc([product.brand, product.name].filter(Boolean).join(" ")) + '</h1>' +
-    '<p class="disclosure">(paid link) As an Amazon Associate I earn from qualifying purchases. Check price, stock, and details on the retailer site before buying.</p>' +
-    '<p class="intro">' + esc(fullDescription) + '</p>' + (image ? '<img class="product-hero" src="' + esc(image) + '" alt="' + esc(product.name) + '" loading="eager" decoding="async">' : "") + cta +
+    '<p class="disclosure">(Paid link) As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Prices and availability can change \u2014 check Amazon for the latest. <a href="/standards.html">Editorial standards &amp; disclosures</a></p>' +
+    (image ? '<img class="product-hero" src="' + esc(image) + '" alt="' + esc(product.name) + '" loading="eager" decoding="async">' : "") + cta +
+    '<p class="intro">' + esc(fullDescription) + '</p>' + bestFor +
     (Array.isArray(product.benefits) && product.benefits.length ? '<div class="box"><h2 style="margin-top:0">Why we like it</h2><ul>' + list(product.benefits) + '</ul></div>' : "") +
     optional("How to use it", product.how_to) + optional("Who it may suit", product.who_for) +
     optional("Who may want to skip it", product.who_skip) + optional("What to check before buying", product.check_before) +
-    (faq ? "<h2>FAQ</h2>" + faq : "") +
-    (relatedHTML ? '<h2>Pairs well with</h2><p>More ' + esc(category) + ' finds:</p><div class="related">' + relatedHTML + '</div>' : "") +
-    '<p style="margin-top:28px"><a href="/#featured">Back to all finds</a></p>';
+    (faq ? "<h2>FAQ</h2>" + faq : "") + (retailer ? cta : "") +
+    (relatedHTML ? '<h2>Pairs well with</h2><p>More handpicked finds, and more <a href="' + categoryHref + '">' + esc(category) + '</a> finds:</p><div class="product-grid">' + relatedHTML + '</div>' : "") +
+    '<p style="margin-top:28px"><a href="' + categoryHref + '">Browse ' + esc(category) + '</a> \u00b7 <a href="/#featured">Back to all finds</a> \u00b7 <a href="/#journal">Journal guides</a></p>';
   return { title, description, canonical, image: image ? url.origin + image : "", body };
 }
 export async function onRequest({ request, env }) {
