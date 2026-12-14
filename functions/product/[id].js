@@ -3,7 +3,7 @@ const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&a
 const safeImage = (value) => typeof value === "string" && /^assets\/[a-zA-Z0-9_./% -]+$/.test(value) && !value.includes("..") ? "/" + value : "";
 const list = (value) => Array.isArray(value) ? value.filter((x) => typeof x === "string" && x.trim()).map((x) => "<li>" + esc(x) + "</li>").join("") : "";
 function render(product, products, url) {
-  const title = product.brand + " " + product.name + " | Ohhgood!";
+  const title = [product.brand, product.name].filter(Boolean).join(" ") + " | Ohhgood!";
   const description = String(product.description || "An independent find from Ohhgood!").slice(0, 160);
   const canonical = url.origin + "/product/" + product.id;
   const image = safeImage(product.image);
@@ -12,7 +12,7 @@ function render(product, products, url) {
   const related = products.filter((p) => p && p.status === "published" && p.category === product.category && p.id !== product.id).slice(0, 3);
   const relatedHTML = related.map((p) => {
     const src = safeImage(p.image);
-    return '<a href="/product/' + encodeURIComponent(p.id) + '">' + (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy">' : "") + '<span>' + esc(p.brand + " " + p.name) + '</span></a>';
+    return '<a href="/product/' + encodeURIComponent(p.id) + '">' + (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy">' : "") + '<span>' + esc([p.brand, p.name].filter(Boolean).join(" ")) + '</span></a>';
   }).join("");
   const cta = retailer ? '<a class="cta-below-img" href="' + esc(retailer) + '" target="_blank" rel="nofollow sponsored noopener noreferrer">View at Retailer</a><p class="cta-note">Opens the retailer in a new tab. Check current price, availability, and details before buying.</p>' : '<p class="cta-note">A retailer link has not been verified for this find yet.</p>';
   const optional = (heading, value) => {
@@ -21,7 +21,7 @@ function render(product, products, url) {
   };
   const faq = Array.isArray(product.faq) ? product.faq.filter((f) => f && typeof f.q === "string" && typeof f.a === "string").map((f) => "<h3>" + esc(f.q) + "</h3><p>" + esc(f.a) + "</p>").join("") : "";
   const body = '<p class="crumb"><a href="/">Home</a> / <a href="/#featured">' + esc(category) + '</a> / ' + esc(product.name) + '</p>' +
-    '<p class="eyebrow">' + esc(category) + '</p><h1>' + esc(product.brand) + " " + esc(product.name) + '</h1>' +
+    '<p class="eyebrow">' + esc(category) + '</p><h1>' + esc([product.brand, product.name].filter(Boolean).join(" ")) + '</h1>' +
     '<p class="disclosure">(paid link) As an Amazon Associate I earn from qualifying purchases. Check price, stock, and details on the retailer site before buying.</p>' +
     '<p class="intro">' + esc(description) + '</p>' + (image ? '<img class="product-hero" src="' + esc(image) + '" alt="' + esc(product.name) + '" loading="eager" decoding="async">' : "") + cta +
     (Array.isArray(product.benefits) && product.benefits.length ? '<div class="box"><h2 style="margin-top:0">Why we like it</h2><ul>' + list(product.benefits) + '</ul></div>' : "") +
