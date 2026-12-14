@@ -196,7 +196,7 @@
   },
   {
     "id": "amber-sandalwood-candle",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Amber & Sandalwood Scented Candle , 16 oz",
     "category": "cozy",
     "description": "A large 16-ounce jar candle with an amber and sandalwood fragrance profile.",
@@ -241,7 +241,7 @@
   },
   {
     "id": "under-drawer-clamp-organizer",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Clamp-On Under-Drawer Storage Organizer",
     "category": "tidy",
     "description": "A clamp-on storage organizer designed to add a small storage space beneath a desk or drawer.",
@@ -256,7 +256,7 @@
   },
   {
     "id": "magnolia-sandalwood-candle",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Magnolia Sandalwood Scented Candle",
     "category": "cozy",
     "description": "A scented candle combining magnolia and sandalwood fragrance notes.",
@@ -331,7 +331,7 @@
   },
   {
     "id": "vintage-amber-candle-warmer",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Vintage Amber Candle Warmer Lamp with Timer",
     "category": "cozy",
     "description": "A vintage-style candle warmer lamp with an amber glass shade and timer function.",
@@ -361,7 +361,7 @@
   },
   {
     "id": "adjustable-candle-warmer-lamp",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Adjustable Candle Warmer Lamp with Timer",
     "category": "cozy",
     "description": "An adjustable-height candle warmer lamp with dimming and timer controls.",
@@ -436,7 +436,7 @@
   },
   {
     "id": "linen-reading-journal-120",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Linen-Bound Reading Journal , 120 Pages",
     "category": "ritual",
     "description": "A linen-bound reading journal with 120 pages for recording books and reading notes.",
@@ -556,7 +556,7 @@
   },
   {
     "id": "artificial-monstera-plant",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Artificial Monstera Deliciosa Plant",
     "category": "green",
     "description": "An artificial Monstera-style plant for adding greenery without live-plant care.",
@@ -571,7 +571,7 @@
   },
   {
     "id": "faux-tree-monstera",
-    "brand": "Brand not specified",
+    "brand": "",
     "name": "Artificial Faux Monstera Tree",
     "category": "green",
     "description": "An artificial Monstera-style tree for decorative indoor greenery.",
