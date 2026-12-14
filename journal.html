@@ -14,7 +14,7 @@
 <title>Good Journal — Ohhgood!</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>
 !function(e){if(!window.pintrk){window.pintrk=function(){window.pintrk.queue.push(Array.prototype.slice.call(arguments))};var n=window.pintrk;n.queue=[],n.version="3.0";var t=document.createElement("script");t.async=!0;t.src=e;var r=document.getElementsByTagName("script")[0];r.parentNode.insertBefore(t,r)}}("https://s.pinimg.com/ct/core.js");
@@ -78,7 +78,8 @@ function appendSafeRichText(target,source){
    if(local||unsplash){const image=document.createElement("img");image.src=item.cover_image;image.alt="";image.className="article-cover-photo";image.loading="lazy";image.decoding="async";cover.appendChild(image);}
   }
   body.replaceChildren();appendSafeRichText(body,typeof item.body==="string"?item.body:"");
-  const schema={"@context":"https://schema.org","@type":"Article","headline":item.title,"description":item.summary||"","mainEntityOfPage":canonicalURL,...(item.cover_image?{"image":item.cover_image}:{}),"publisher":{"@type":"Organization","name":"Ohhgood!","url":"https://ohhgood.store/"}};
+  const schema={"@context":"https://schema.org","@type":"Article","headline":item.title,"description":item.summary||"","mainEntityOfPage":canonicalURL,...(item.cover_image?{"image":item.cover_image}:{}),...(item.published_at?{"datePublished":item.published_at}:{}),...(item.updated_at?{"dateModified":item.updated_at}:{}),"author":{"@type":"Organization","name":"Ohhgood!"},"publisher":{"@type":"Organization","name":"Ohhgood!","url":"https://ohhgood.store/","logo":{"@type":"ImageObject","url":"https://ohhgood.store/assets/logo-tagline.webp"}}};
+  let dateEl=document.getElementById("article-date");if(!dateEl&&summary&&summary.parentNode){dateEl=document.createElement("p");dateEl.id="article-date";summary.parentNode.insertBefore(dateEl,summary);}if(dateEl&&(item.updated_at||item.published_at)){const d=new Date(item.updated_at||item.published_at);if(!isNaN(d))dateEl.textContent=(item.updated_at?"Updated ":"Published ")+d.toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});}
   const jsonLd=document.createElement("script");jsonLd.type="application/ld+json";jsonLd.textContent=JSON.stringify(schema);document.head.appendChild(jsonLd);
  }catch(error){console.error("Ohhgood! journal story could not be loaded:",error);title.textContent="Unable to load this story.";summary.textContent="";body.textContent="Please refresh in a moment.";}
 })();
