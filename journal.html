@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index, follow">
 <meta name="description" content="Thoughtful tips and little discoveries from Ohhgood!">
-<link rel="canonical" href="https://ohhgood.store/journal.html">
+<link rel="canonical" href="https://ohhgood.store/journal">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ohhgood!">
 <meta property="og:title" content="Good Journal — Ohhgood!">
@@ -80,7 +80,7 @@ function appendSafeRichText(target,source){
   body.replaceChildren();appendSafeRichText(body,typeof item.body==="string"?item.body:"");
   const schema={"@context":"https://schema.org","@type":"Article","headline":item.title,"description":item.summary||"","mainEntityOfPage":canonicalURL,...(item.cover_image?{"image":item.cover_image}:{}),"publisher":{"@type":"Organization","name":"Ohhgood!","url":"https://ohhgood.store/"}};
   const jsonLd=document.createElement("script");jsonLd.type="application/ld+json";jsonLd.textContent=JSON.stringify(schema);document.head.appendChild(jsonLd);
- }catch(error){console.error("Ohhgood! journal story could not be loaded:",error);setMeta('meta[name="robots"]',"content","no"+"index,follow");title.textContent="Unable to load this story.";summary.textContent="";body.textContent="Please refresh in a moment.";}
+ }catch(error){console.error("Ohhgood! journal story could not be loaded:",error);title.textContent="Unable to load this story.";summary.textContent="";body.textContent="Please refresh in a moment.";}
 })();
 </script>
 </body>

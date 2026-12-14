@@ -7,7 +7,7 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ohhgood.store/journal.html</loc>
+    <loc>https://ohhgood.store/journal</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -31,19 +31,19 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://ohhgood.store/journal.html?slug=small-desk-improvements</loc>
+    <loc>https://ohhgood.store/journal?slug=small-desk-improvements</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ohhgood.store/journal.html?slug=a-kinder-daily-routine</loc>
+    <loc>https://ohhgood.store/journal?slug=a-kinder-daily-routine</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ohhgood.store/journal.html?slug=pack-your-tech-essentials</loc>
+    <loc>https://ohhgood.store/journal?slug=pack-your-tech-essentials</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
