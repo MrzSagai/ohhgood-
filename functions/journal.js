@@ -124,7 +124,7 @@ const STYLE = `
   }
 `;
 
-function page({ title, description, canonical, ogType, ogImage, robots, jsonLd, main }) {
+function page({ title, description, canonical, ogType, ogImage, ogImageAlt, publishedTime, modifiedTime, robots, jsonLd, main }) {
   const year = new Date().getFullYear();
   return `<!doctype html>
 <html lang="en" data-theme="light">
@@ -139,7 +139,7 @@ function page({ title, description, canonical, ogType, ogImage, robots, jsonLd, 
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(canonical)}">
-${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">\n` : ""}<meta name="twitter:card" content="${ogImage ? "summary_large_image" : "summary"}">
+${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">\n` : ""}${ogImage && ogImageAlt ? `<meta property="og:image:alt" content="${esc(ogImageAlt)}">\n` : ""}${publishedTime ? `<meta property="article:published_time" content="${esc(publishedTime)}">\n` : ""}${modifiedTime ? `<meta property="article:modified_time" content="${esc(modifiedTime)}">\n` : ""}${ogType === "article" ? `<meta property="article:author" content="Ohhgood!">\n` : ""}<meta name="twitter:card" content="${ogImage ? "summary_large_image" : "summary"}">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 ${ogImage ? `<meta name="twitter:image" content="${esc(ogImage)}">\n` : ""}<title>${esc(title)}</title>
@@ -257,6 +257,9 @@ ${renderBody(article.body)}
     canonical,
     ogType: "article",
     ogImage: coverAbsolute,
+    ogImageAlt: article.title,
+    publishedTime: article.published_at || "",
+    modifiedTime: article.updated_at || "",
     jsonLd: {
       "@context": "https://schema.org", "@type": "Article",
       headline: article.title,
