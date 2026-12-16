@@ -734,5 +734,165 @@
     "status": "published",
     "best_for": "Beginners who want paints, brushes, and paper together in one ready-to-start set.",
     "retailer_url": "https://www.amazon.com/dp/B0822Z8Q5W?tag=ohhgood0c-20"
+  },
+  {
+    "id": "bedsure-satin-pillowcase",
+    "brand": "Bedsure",
+    "name": "Satin Pillowcase with Zipper, Standard Beige, Set of 2",
+    "category": "cozy",
+    "description": "A hotel bed looks finished partly because the pillows match. This set of two beige satin pillowcases gives a standard bed that same pulled-together feeling without buying new bedding: the smooth, low-friction surface lets hair slide instead of catching the way it can on cotton, and the beige tone sits quietly beside white, cream, or linen sheets. Each case is standard size, 20 by 26 inches, with a hidden zipper that keeps the pillow insert from creeping out during the night, and having two means the guest pillows can match yours instead of wearing whatever was left in the drawer. Note: satin here is polyester, not silk, so expect a silky feel and easy machine washing rather than the breathability of real silk, and measure your pillows first because standard cases will not fit queen inserts.",
+    "benefits": [
+      "Set of 2 standard cases, 20 x 26 inches",
+      "Hidden zipper keeps the insert in place",
+      "Smooth satin surface, gentler on hair than cotton"
+    ],
+    "image": "assets/bedsure-satin-pillowcase.webp",
+    "status": "published",
+    "best_for": "Standard pillows that need a matched, hotel-like finish — especially if hair tangles or frizzes on cotton and guests use the spare pillows.",
+    "retailer_url": "https://www.amazon.com/dp/B0BWMTF9HC?tag=ohhgood0c-20"
+  },
+  {
+    "id": "lectrofan-evo-sound-machine",
+    "brand": "LectroFan",
+    "name": "EVO Non-Looping Sound Machine, White",
+    "category": "cozy",
+    "description": "Thin walls have a way of narrating the whole building at 1 a.m. The LectroFan EVO answers with steady background sound instead of silence that every door slam can break: 22 non-looping sounds generated electronically, covering ten fan variations, ten white, pink, and brown noise options, and two ocean surf sounds, so there is no short recording seam to notice once you start listening for it. Volume adjusts in fine steps, which matters at night when the difference between masking the hallway and keeping yourself awake is small, and a sleep timer can switch it off after you drift. It runs on USB or the included AC adapter and has a 3.5 mm jack for headphones or a pillow speaker. Note: there is no battery, app, or night light — it is a one-job bedside machine, and it needs to stay plugged in.",
+    "benefits": [
+      "22 non-looping fan, noise, and ocean sounds",
+      "Fine volume steps plus a sleep timer",
+      "USB or AC powered, 3.5 mm audio jack"
+    ],
+    "image": "assets/lectrofan-evo-sound-machine.webp",
+    "status": "published",
+    "best_for": "Light sleepers, thin walls, and guest rooms where household noise changes at night and a steady sound layer helps the room feel private.",
+    "retailer_url": "https://www.amazon.com/dp/B074FL2HL2?tag=ohhgood0c-20"
+  },
+  {
+    "id": "mzoo-contoured-sleep-mask",
+    "brand": "MZOO",
+    "name": "Contoured Sleep Mask, Black",
+    "category": "ritual",
+    "description": "Blackout curtains are a project; a contoured sleep mask is a drawer item. This MZOO mask uses deep 13 mm arc-shaped eye cups in low-rebound memory foam, so the fabric sits around your eyes instead of pressing on them — you can blink, and lashes are left alone. Padded sealing around the nose bridge is there to close the light leak that flat masks usually leave, and the thinner curved sides are shaped to stay comfortable when you roll onto your side. The strap adjusts for different head sizes and is made not to snag hair, and the box includes earplugs and a travel pouch, which makes it easy to keep one at home and still pack it for trips. Note: fit is personal with any mask, so if you dislike anything touching your face, this will not change your mind; hand wash it before first use.",
+    "benefits": [
+      "Deep contoured cups, no pressure on the eyes",
+      "Nose padding seals the usual light leak",
+      "Adjustable strap, earplugs and pouch included"
+    ],
+    "image": "assets/mzoo-contoured-sleep-mask.webp",
+    "status": "published",
+    "best_for": "East-facing bedrooms, early summer light, naps, and travel — anyone who wants darkness without installing blackout curtains.",
+    "retailer_url": "https://www.amazon.com/dp/B07KC5DWCC?tag=ohhgood0c-20"
+  },
+  {
+    "id": "jall-wake-up-light",
+    "brand": "JALL",
+    "name": "Wake Up Light Sunrise Alarm Clock",
+    "category": "cozy",
+    "description": "Winter mornings are easier when the room brightens before the alarm insists. This JALL wake-up light gradually increases its glow to imitate a sunrise, so waking feels less like being switched on and more like drifting up. It doubles as a bedside lamp with adjustable brightness and color options for reading, a nightlight for late evenings, and a clock with dual alarms for weekday and weekend schedules. Built-in natural sounds and FM radio give you gentler options than a phone buzzer, and the snooze is there for honest mornings. Note: it needs to stay plugged in, and light therapy claims vary by person — treat it as a kinder alarm, not a medical device.",
+    "benefits": [
+      "Gradual sunrise simulation before the alarm",
+      "Dual alarms, snooze, FM radio and natural sounds",
+      "Doubles as a dimmable bedside lamp and nightlight"
+    ],
+    "image": "assets/jall-wake-up-light.webp",
+    "status": "published",
+    "best_for": "Dark winter mornings, windowless bedrooms, and anyone whose phone alarm starts the day with a jolt.",
+    "retailer_url": "https://www.amazon.com/dp/B081CHLF46?tag=ohhgood0c-20"
+  },
+  {
+    "id": "zenso-matcha-whisk-set",
+    "brand": "ZENSO",
+    "name": "Premium Matcha Whisk Set, 8 Piece",
+    "category": "ritual",
+    "description": "Matcha rewards a small ceremony: warm the bowl, sift the powder, whisk in a quick W until a fine foam forms. This eight-piece ZENSO set gathers the tools in one place — a handmade ceramic bowl, a purple bamboo whisk with its holder, a sifter, a bamboo scoop with holder, a tea cloth, and a spoon — so the ritual does not begin with hunting through kitchen drawers. The whisk holder matters more than it looks, because it keeps the delicate tines in shape between uses. Note: bamboo whisks are hand-wash only and eventually wear; treat the whisk as a consumable, not a lifetime tool.",
+    "benefits": [
+      "Eight pieces: bowl, whisk, holder, sifter, scoop and more",
+      "Purple bamboo whisk with shape-keeping holder",
+      "Handmade ceramic bowl for whisking and drinking"
+    ],
+    "image": "assets/zenso-matcha-whisk-set.webp",
+    "status": "published",
+    "best_for": "Matcha beginners who want the full ritual in one box instead of assembling tools piece by piece.",
+    "retailer_url": "https://www.amazon.com/dp/B0FQV5JZQW?tag=ohhgood0c-20"
+  },
+  {
+    "id": "hario-v60-starter-set",
+    "brand": "Hario",
+    "name": "V60 Pour Over Coffee Starter Set, Size 02, Black",
+    "category": "ritual",
+    "description": "Pour over coffee asks for four unhurried minutes and gives back a cleaner cup than most machines. This Hario starter set includes the pieces that matter: the V60-02 dripper with its spiral ribs and single large hole, a glass coffee server, a measuring scoop, and a starter pack of 40 paper filters. The size 02 brews one to four cups, which covers a solo morning or coffee for two without taking over the counter. Because the dripper is plastic, it is light, hard to break, and easy to rinse. Note: you still need a kettle and fresh filters once the starter pack runs out, and grind size changes the result more than any gadget.",
+    "benefits": [
+      "V60-02 dripper, glass server, scoop and 40 filters",
+      "Brews one to four cups, size 02",
+      "Light, durable dripper that rinses clean"
+    ],
+    "image": "assets/hario-v60-starter-set.webp",
+    "status": "published",
+    "best_for": "First-time pour over brewers who want the classic setup complete in one box.",
+    "retailer_url": "https://www.amazon.com/dp/B00JJIOJ7E?tag=ohhgood0c-20"
+  },
+  {
+    "id": "bedsure-gentlesoft-throw",
+    "brand": "Bedsure",
+    "name": "GentleSoft Throw Blanket, Off White, 50 x 60 Inches",
+    "category": "cozy",
+    "description": "A throw blanket earns its place by being the layer you actually reach for: over legs while reading, folded at the foot of the bed, or around shoulders on a cool evening. This Bedsure GentleSoft throw is sized 50 by 60 inches, large enough to cover one person properly without pooling on the floor, and the off white color sits quietly beside cream, beige, and linen bedding. The fleece is soft and lightweight rather than heavy, which suits mild evenings and air-conditioned rooms. Note: it is polyester fleece, not wool or linen, so expect easy machine washing and warmth without the breathability of natural fibers.",
+    "benefits": [
+      "50 x 60 inches, covers one person properly",
+      "Soft lightweight fleece for couch or bed",
+      "Off white pairs with cream and linen bedding"
+    ],
+    "image": "assets/bedsure-gentlesoft-throw.webp",
+    "status": "published",
+    "best_for": "Reading chairs, guest beds, and anyone who wants a calm neutral layer within arm's reach.",
+    "retailer_url": "https://www.amazon.com/dp/B0BPLB81LX?tag=ohhgood0c-20"
+  },
+  {
+    "id": "bmboryxa-bamboo-bed-tray",
+    "brand": "Bmboryxa",
+    "name": "Bamboo Bed Table Tray with Foldable Legs",
+    "category": "cozy",
+    "description": "Breakfast in bed usually fails at the balancing act. This bamboo bed tray gives a plate, a mug, and a book a flat, stable surface with foldable legs and a support bar that keeps them from collapsing mid-sip. The tabletop measures about 15.9 by 10.8 inches, enough for a small breakfast or a laptop, and the legs fold flat so it slides under a bed or beside a sofa when not in use. Bamboo keeps it light enough to carry one-handed. Note: it is a tray, not a desk — heavy laptops and full dinner spreads belong on a real table, and wipe spills promptly to protect the finish.",
+    "benefits": [
+      "Foldable legs with a stabilizing support bar",
+      "About 15.9 x 10.8 inch bamboo tabletop",
+      "Folds flat for under-bed or sofa-side storage"
+    ],
+    "image": "assets/bmboryxa-bamboo-bed-tray.webp",
+    "status": "published",
+    "best_for": "Slow weekend breakfasts, sick days, and laptop-on-the-couch evenings that need a steady surface.",
+    "retailer_url": "https://www.amazon.com/dp/B0FMXV7ZR8?tag=ohhgood0c-20"
+  },
+  {
+    "id": "ikigai-book",
+    "brand": "Héctor García & Francesc Miralles",
+    "name": "Ikigai: The Japanese Secret to a Long and Happy Life, Hardcover",
+    "category": "ritual",
+    "description": "Some books are for finishing; this one is for keeping nearby. Ikigai explores the Japanese idea of a reason for being through the daily habits of people in Okinawa — staying active, eating until nearly full, keeping close friendships, and having a small purpose to wake up to. At 208 pages in a compact hardcover, it reads in a few slow sittings and rewards re-reading a chapter with morning tea. It pairs naturally with a journal: read a few pages, then write down one small thing worth getting up for. Note: it is a gentle philosophy book, not a medical or longevity guarantee.",
+    "benefits": [
+      "208-page illustrated hardcover, Penguin Life",
+      "Short chapters suited to slow morning reading",
+      "Pairs well with a journaling ritual"
+    ],
+    "image": "assets/ikigai-book.webp",
+    "status": "published",
+    "best_for": "Slow mornings, gift-giving, and anyone rebuilding a gentler daily rhythm.",
+    "retailer_url": "https://www.amazon.com/dp/0143130722?tag=ohhgood0c-20"
+  },
+  {
+    "id": "fellow-corvo-ekg-pro",
+    "brand": "Fellow",
+    "name": "Corvo EKG Pro Electric Kettle, Matte White with Maple Handle, 0.9 Liter",
+    "category": "ritual",
+    "description": "Water temperature is the quiet variable in both pour over coffee and matcha: too hot scorches, too cool under-extracts. The Fellow Corvo EKG Pro heats 0.9 liters quickly and holds a precise temperature you set, with a built-in brew timer and scheduling so water can be ready when you walk into the kitchen. The wide spout pours faster and less delicately than a gooseneck, which suits tea, matcha, and everyday coffee more than competition pour over. The matte white body with maple accents looks calm on a counter. Note: this is a premium kettle; a basic kettle still boils water, so buy it for temperature control and daily pleasure, not necessity.",
+    "benefits": [
+      "Precise temperature control with hold",
+      "0.9 liter capacity, quick heating",
+      "Brew timer and scheduling, wide spout"
+    ],
+    "image": "assets/fellow-corvo-ekg-pro.webp",
+    "status": "published",
+    "best_for": "Tea and matcha drinkers who care about water temperature, and design lovers upgrading a daily ritual.",
+    "retailer_url": "https://www.amazon.com/dp/B0DQYLRDJQ?tag=ohhgood0c-20"
   }
 ]
