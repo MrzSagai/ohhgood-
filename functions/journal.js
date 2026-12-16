@@ -238,14 +238,15 @@ function renderArticle(article) {
   const coverAbsolute = cover ? new URL(cover, SITE).href : "";
   const dateValue = article.updated_at || article.published_at || "";
   const date = dateValue ? new Date(dateValue) : null;
-  const dateLine = date && !isNaN(date)
-    ? `<p id="article-date">${article.updated_at ? "Updated " : "Published "}${date.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</p>\n    `
+  const dateText = date && !isNaN(date)
+    ? ` · ${article.updated_at ? "Updated " : "Published "}${date.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}`
     : "";
+  const dateLine = `<p id="article-date">By Ohhgood!${dateText}</p>\n    `;
   const main = `  <article class="journal-article container">
     <p class="eyebrow">GOOD JOURNAL</p>
     <h1 id="article-title">${esc(article.title)}</h1>
     ${dateLine}<p id="article-summary">${esc(summary)}</p>
-    ${cover ? `<div id="article-cover"><img class="article-cover-photo" src="${esc(cover)}" alt="" loading="lazy" decoding="async"></div>` : '<div id="article-cover"></div>'}
+    ${cover ? `<div id="article-cover"><img class="article-cover-photo" src="${esc(cover)}" alt="${esc(article.title)}" loading="lazy" decoding="async"></div>` : '<div id="article-cover"></div>'}
     <div id="article-body">
 ${renderBody(article.body)}
     </div>
