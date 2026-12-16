@@ -58,7 +58,7 @@ function renderGrid() {
     catPeek.appendChild(catImage);
     const image = document.createElement("img");
     image.src = safeImagePath(product.image);
-    image.alt = product.name;
+    image.alt = product.brand ? product.brand + " " + product.name : product.name;
     image.loading = "lazy";
     image.decoding = "async";
     image.addEventListener("error", () => { image.hidden = true; }, { once: true });
