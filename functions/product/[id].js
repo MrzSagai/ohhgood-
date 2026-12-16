@@ -20,7 +20,7 @@ function render(product, products, url) {
     .sort((a, b) => b.score - a.score).slice(0, 4).map((x) => x.p);
   const relatedHTML = related.map((p) => {
     const src = safeImage(p.image);
-    return '<a class="product-card" href="/product/' + encodeURIComponent(p.id) + '"><div class="product-image-wrap">' + (src ? '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async">' : "") + '</div><span class="product-name">' + esc([p.brand, p.name].filter(Boolean).join(" ")) + '</span><small class="product-cat">' + esc(CATEGORY_LABELS[p.category] || "Find") + '</small></a>';
+    return '<a class="product-card" href="/product/' + encodeURIComponent(p.id) + '"><div class="product-image-wrap">' + (src ? '<img src="' + esc(src) + '" alt="' + esc([p.brand, p.name].filter(Boolean).join(" ")) + '" loading="lazy" decoding="async">' : "") + '</div><span class="product-name">' + esc([p.brand, p.name].filter(Boolean).join(" ")) + '</span><small class="product-cat">' + esc(CATEGORY_LABELS[p.category] || "Find") + '</small></a>';
   }).join("");
   const track = "if(window.gtag){gtag('event','affiliate_click',{product_id:'" + product.id + "',product_name:'" + esc([product.brand, product.name].filter(Boolean).join(" ")).replace(/'/g, "") + "',category:'" + product.category + "'});}if(window.pintrk){pintrk('track','lead',{product_id:'" + product.id + "'});}";
   const isAmazon = retailer && /(^|\.)amazon\./.test(new URL(retailer).hostname);
@@ -36,7 +36,7 @@ function render(product, products, url) {
   const body = '<p class="crumb"><a href="/">Home</a> / <a href="' + categoryHref + '">' + esc(category) + '</a> / ' + esc(product.name) + '</p>' +
     '<p class="eyebrow">' + esc(category) + '</p><h1>' + esc([product.brand, product.name].filter(Boolean).join(" ")) + '</h1>' +
     '<p class="disclosure">(Paid link) As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Prices and availability can change \u2014 check Amazon for the latest. <a href="/standards.html">Editorial standards &amp; disclosures</a></p>' +
-    (image ? '<img class="product-hero" src="' + esc(image) + '" alt="' + esc(product.name) + '" loading="eager" decoding="async">' : "") + cta +
+    (image ? '<img class="product-hero" src="' + esc(image) + '" alt="' + esc([product.brand, product.name].filter(Boolean).join(" ")) + '" loading="eager" decoding="async">' : "") + cta +
     '<p class="intro">' + esc(fullDescription) + '</p>' + bestFor +
     (Array.isArray(product.benefits) && product.benefits.length ? '<div class="box"><h2 style="margin-top:0">Why we like it</h2><ul>' + list(product.benefits) + '</ul></div>' : "") +
     optional("How to use it", product.how_to) + optional("Who it may suit", product.who_for) +
