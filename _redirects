@@ -26,5 +26,6 @@
 /product/herbal-tea-ritual-set /product/tazo-calm-chamomile-tea 301
 /product/omysa-midcentury-planter /#featured 301
 /product/monstera-starter-plant /product/wemonakaik-live-monstera 301
-/products/* / 301
+/products/:slug /product/:slug 301
+/collections/journal-notebook /category/ritual 301
 /collections/* / 301

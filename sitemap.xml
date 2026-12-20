@@ -1,325 +1,229 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ohhgood.store/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+    <lastmod>2026-12-20</lastmod>
+    </url>
   <url>
     <loc>https://ohhgood.store/journal</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+    <lastmod>2026-12-20</lastmod>
+    </url>
   <url>
-    <loc>https://ohhgood.store/privacy.html</loc>
+    <loc>https://ohhgood.store/privacy</loc>
     <lastmod>2026-11-07</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+    </url>
   <url>
-    <loc>https://ohhgood.store/contact.html</loc>
+    <loc>https://ohhgood.store/contact</loc>
     <lastmod>2026-11-07</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+    </url>
   <url>
-    <loc>https://ohhgood.store/standards.html</loc>
+    <loc>https://ohhgood.store/standards</loc>
     <lastmod>2026-11-07</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/journal?slug=small-desk-improvements</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    <lastmod>2026-12-15</lastmod>
+    </url>
   <url>
     <loc>https://ohhgood.store/journal?slug=a-kinder-daily-routine</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    <lastmod>2026-12-15</lastmod>
+    </url>
   <url>
     <loc>https://ohhgood.store/journal?slug=pack-your-tech-essentials</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    <lastmod>2026-12-15</lastmod>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/maxgear-mesh-3pack</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/joyroom-cable-organizer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/bagsmart-electronics-organizer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/yecaye-cable-tray-l-clamp</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/nuvograin-laptop-stand</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/lamicall-phone-stand</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/oxo-laptop-cleaner</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/yecaye-cable-tray-all-metal</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/s-and-c-living-bamboo-dividers</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/dawntrees-felt-desk-mat</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/weenson-dual-monitor-stand</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/rocdeer-bamboo-monitor-shelf</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/benq-screenbar-halo</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/amber-sandalwood-candle</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/mind-design-purpose-planner</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/ceramic-planter-stand-set</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/under-drawer-clamp-organizer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/magnolia-sandalwood-candle</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/manly-indulgence-black-sandalwood-candle</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/sand-fog-vanilla-sandalwood-candle</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/candeldo-candle-warmer-amber</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/funistree-flower-candle-warmer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/vintage-amber-candle-warmer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/vankada-gold-candle-warmer</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/adjustable-candle-warmer-lamp</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/moncur-home-bookish-stickers</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/comkiso-reading-journal</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/zicoto-reading-journal</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/ipoul-hardcover-journal</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/linen-reading-journal-120</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/portage-aesthetic-notebook</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/tazo-calm-chamomile-tea</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/vahdam-turmeric-ginger-tea</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/traditional-medicinals-chamomile-lavender</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/ziozertt-adjustable-plant-stand</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/fox-fern-plant-stand</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/wemonakaik-live-monstera</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/artificial-monstera-plant</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/faux-tree-monstera</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+    </url>
   <url>
     <loc>https://ohhgood.store/product/hollyone-artificial-monstera</loc>
     <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url><loc>https://ohhgood.store/category/tidy</loc></url>
-  <url><loc>https://ohhgood.store/category/cozy</loc></url>
-  <url><loc>https://ohhgood.store/category/ritual</loc></url>
-  <url><loc>https://ohhgood.store/category/green</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=candle-warmer-evening-ritual</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=monstera-plant-corner-beginners</loc></url>
-  <url><loc>https://ohhgood.store/product/five-minute-journal</loc></url>
-  <url><loc>https://ohhgood.store/product/leuchtturm-pen-loop</loc></url>
-  <url><loc>https://ohhgood.store/product/hiware-glass-teapot</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=slow-morning-ritual</loc></url>
-  <url><loc>https://ohhgood.store/product/paitin-crochet-bunny-kit</loc></url>
-  <url><loc>https://ohhgood.store/product/galison-serenity-meow-puzzle</loc></url>
-  <url><loc>https://ohhgood.store/product/nicpro-watercolor-set</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=cozy-hobby-night</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=cozy-gifts-for-homebodies</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=best-candle-warmer-lamps-with-timers</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=small-desk-organization-ideas</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=reading-journal-book-lover-gifts</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=faux-vs-live-monstera</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=cozy-christmas-morning-gifts-slow-living</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=gentle-january-home-reset</loc></url>
-  <url><loc>https://ohhgood.store/product/bedsure-satin-pillowcase</loc></url>
-  <url><loc>https://ohhgood.store/product/lectrofan-evo-sound-machine</loc></url>
-  <url><loc>https://ohhgood.store/product/mzoo-contoured-sleep-mask</loc></url>
-  <url><loc>https://ohhgood.store/product/jall-wake-up-light</loc></url>
-  <url><loc>https://ohhgood.store/product/zenso-matcha-whisk-set</loc></url>
-  <url><loc>https://ohhgood.store/product/hario-v60-starter-set</loc></url>
-  <url><loc>https://ohhgood.store/product/bedsure-gentlesoft-throw</loc></url>
-  <url><loc>https://ohhgood.store/product/bmboryxa-bamboo-bed-tray</loc></url>
-  <url><loc>https://ohhgood.store/product/ikigai-book</loc></url>
-  <url><loc>https://ohhgood.store/product/fellow-corvo-ekg-pro</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=hotel-like-bedroom-reset</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=sunrise-alarm-slow-morning-upgrades</loc></url>
-  <url><loc>https://ohhgood.store/journal?slug=pour-over-vs-matcha-slow-brew-gifts</loc></url>
+    </url>
+  <url><loc>https://ohhgood.store/category/tidy</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/category/cozy</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/category/ritual</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/category/green</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=candle-warmer-evening-ritual</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=monstera-plant-corner-beginners</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/five-minute-journal</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/leuchtturm-pen-loop</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/hiware-glass-teapot</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=slow-morning-ritual</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/paitin-crochet-bunny-kit</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/galison-serenity-meow-puzzle</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/nicpro-watercolor-set</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=cozy-hobby-night</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=cozy-gifts-for-homebodies</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=best-candle-warmer-lamps-with-timers</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=small-desk-organization-ideas</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=reading-journal-book-lover-gifts</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=faux-vs-live-monstera</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=cozy-christmas-morning-gifts-slow-living</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=gentle-january-home-reset</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/bedsure-satin-pillowcase</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/lectrofan-evo-sound-machine</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/mzoo-contoured-sleep-mask</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/jall-wake-up-light</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/zenso-matcha-whisk-set</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/hario-v60-starter-set</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/bedsure-gentlesoft-throw</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/bmboryxa-bamboo-bed-tray</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/ikigai-book</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/product/fellow-corvo-ekg-pro</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=hotel-like-bedroom-reset</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=sunrise-alarm-slow-morning-upgrades</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ohhgood.store/journal?slug=pour-over-vs-matcha-slow-brew-gifts</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

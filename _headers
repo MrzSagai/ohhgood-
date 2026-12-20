@@ -4,3 +4,10 @@
   Cache-Control: public, max-age=86400
 /app.js
   Cache-Control: public, max-age=86400
+
+https://ohhgood2.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.ohhgood2.pages.dev/*
+  X-Robots-Tag: noindex
+https://dev.ohhgood.store/*
+  X-Robots-Tag: noindex
