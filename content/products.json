@@ -907,5 +907,18 @@
     "image": "assets/category-tidy.webp",
     "retailer_url": "https://www.amazon.com/dp/B0CN9PPZCK?tag=ohhgood0c-20",
     "status": "published"
+  },
+  {
+    "id": "levoit-core-300-air-purifier",
+    "brand": "LEVOIT",
+    "name": "Core 300 Air Purifier",
+    "category": "cozy",
+    "description": "A small purifier for the room where you read or watch television. Put it where air can move around it, not tucked behind a curtain.",
+    "benefits": [
+      "Good for a reading corner; compact for small rooms; simple everyday use"
+    ],
+    "image": "assets/category-cozy.webp",
+    "retailer_url": "https://www.amazon.com/dp/B083TMWFSZ?tag=ohhgood0c-20",
+    "status": "published"
   }
 ]
