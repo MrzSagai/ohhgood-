@@ -920,5 +920,18 @@
     "image": "assets/category-cozy.webp",
     "retailer_url": "https://www.amazon.com/dp/B083TMWFSZ?tag=ohhgood0c-20",
     "status": "published"
+  },
+  {
+    "id": "thermopro-tp03h-meat-thermometer",
+    "brand": "ThermoPro",
+    "name": "TP03H Digital Meat Thermometer",
+    "category": "tidy",
+    "description": "Takes the guesswork out of chicken, roasts, and burgers. Keep it near the stove so you use it before meat rests.",
+    "benefits": [
+      "Easy to read; helps avoid guessing; handy near the stove"
+    ],
+    "image": "assets/category-tidy.webp",
+    "retailer_url": "https://www.amazon.com/dp/B07Y51PCW7?tag=ohhgood0c-20",
+    "status": "published"
   }
 ]
