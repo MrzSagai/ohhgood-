@@ -894,5 +894,18 @@
     "status": "published",
     "best_for": "Tea and matcha drinkers who care about water temperature, and design lovers upgrading a daily ritual.",
     "retailer_url": "https://www.amazon.com/dp/B0DQYLRDJQ?tag=ohhgood0c-20"
+  },
+  {
+    "id": "fullstar-vegetable-chopper",
+    "brand": "Fullstar",
+    "name": "Vegetable Chopper and Spiralizer",
+    "category": "tidy",
+    "description": "A hand chopper for onions, peppers, and firm vegetables when knife work feels slow. The container catches pieces as you go, so the counter stays neater.",
+    "benefits": [
+      "Helps prep feel faster; container keeps counters neater; good for soups and salads"
+    ],
+    "image": "assets/category-tidy.webp",
+    "retailer_url": "https://www.amazon.com/dp/B0CN9PPZCK?tag=ohhgood0c-20",
+    "status": "published"
   }
 ]
