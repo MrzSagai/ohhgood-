@@ -3,9 +3,10 @@ const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&a
 const safeImage = (value) => typeof value === "string" && /^assets\/[a-zA-Z0-9_./% -]+$/.test(value) && !value.includes("..") ? "/" + value : "";
 const list = (value) => Array.isArray(value) ? value.filter((x) => typeof x === "string" && x.trim()).map((x) => "<li>" + esc(x) + "</li>").join("") : "";
 function render(product, products, url) {
-  const title = [product.brand, product.name].filter(Boolean).join(" ") + " | Ohhgood!";
+  const title = (typeof product.seo_title === "string" && product.seo_title.trim()) ? product.seo_title.trim() : [product.brand, product.name].filter(Boolean).join(" ") + " | Ohhgood!";
   const fullDescription = String(product.description || "An independent find from Ohhgood!");
-  const description = (fullDescription.length > 160 ? fullDescription.slice(0, 157).replace(/\s+\S*$/, "") + "…" : fullDescription);
+  const seoDescription = (typeof product.seo_description === "string" && product.seo_description.trim()) ? product.seo_description.trim() : "";
+  const description = seoDescription || (fullDescription.length > 160 ? fullDescription.slice(0, 157).replace(/\s+\S*$/, "") + "…" : fullDescription);
   const canonical = url.origin + "/product/" + product.id;
   const image = safeImage(product.image);
   const category = CATEGORY_LABELS[product.category] || "Find";
