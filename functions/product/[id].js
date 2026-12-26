@@ -49,6 +49,7 @@ function render(product, products, url) {
 export async function onRequest({ request, env }) {
   const url = new URL(request.url);
   const id = url.pathname.split("/").filter(Boolean).pop() || "";
+  if (id === "index.html" || id === "index") return Response.redirect(new URL("/", url).toString(), 301);
   if (!/^[a-z0-9-]+$/.test(id)) return new Response("Not found", { status:404 });
   try {
     const [templateResponse, dataResponse] = await Promise.all([
