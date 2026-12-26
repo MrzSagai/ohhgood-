@@ -461,7 +461,39 @@
     "image": "assets/ipoul-hardcover-journal.webp",
     "status": "published",
     "best_for": "Everyday journaling and note-taking where a lay-flat binding and hardcover protection matter.",
-    "retailer_url": "https://www.amazon.com/dp/B0H7WC2T14?tag=ohhgood0c-20"
+    "retailer_url": "https://www.amazon.com/dp/B0H7WC2T14?tag=ohhgood0c-20",
+    "seo_title": "iPoul Lay-Flat Journal Notebook | Hardcover Journal",
+    "seo_description": "Looking for an iPoul journal or notebook? This hardcover lay-flat journal opens flat for daily journaling and notes. Check page count, paper and size first.",
+    "how_to": [
+      "Open it flat on the desk so both pages stay put while you write",
+      "Use it for daily journaling, meeting notes, or a commonplace book kept within reach",
+      "Check the listing for page count, paper type, and size before ordering"
+    ],
+    "who_for": [
+      "People who write by hand every day and dislike notebooks snapping shut",
+      "Anyone who wants a hardcover journal that travels in a bag"
+    ],
+    "who_skip": [
+      "Anyone who needs a specific page count, paper type, or size the listing does not match"
+    ],
+    "check_before": [
+      "Page count and paper type on the retailer listing",
+      "Size, so it fits your bag and the pen you write with"
+    ],
+    "faq": [
+      {
+        "q": "Does the iPoul journal lay flat?",
+        "a": "Yes, the lay-flat binding opens flat on the desk, which makes writing across both pages more comfortable."
+      },
+      {
+        "q": "What is this iPoul notebook best for?",
+        "a": "Daily journaling, meeting notes, or a commonplace book that lives within reach."
+      },
+      {
+        "q": "What should I check before ordering?",
+        "a": "Page count, paper type, and size on the retailer listing, since those decide whether it fits your bag and your pen."
+      }
+    ]
   },
   {
     "id": "linen-reading-journal-120",
