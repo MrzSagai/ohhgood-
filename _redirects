@@ -35,4 +35,7 @@
 /finds/standards.html /standards 301
 /finds/privacy.html /privacy 301
 /finds/oxo-sweep-swipe-laptop-cleaner /product/oxo-laptop-cleaner 301
-/product/index.html / 301
+/product/index.html / 301!
+/product.html / 301!
+/product/ / 301!
+/contact.html /contact 301!
