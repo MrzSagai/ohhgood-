@@ -933,5 +933,53 @@
     "image": "assets/thermopro-tp03h-meat-thermometer.webp",
     "retailer_url": "https://www.amazon.com/dp/B07Y51PCW7?tag=ohhgood0c-20",
     "status": "published"
+  },
+  {
+    "id": "laneige-lip-sleeping-mask",
+    "brand": "LANEIGE",
+    "name": "Lip Sleeping Mask, Berry",
+    "category": "ritual",
+    "description": "An overnight lip mask from our Benable cozy list, made to be the last small step before bed. Apply a generous layer to clean, dry lips and leave it on overnight, then wipe off the excess in the morning. The Berry version is formulated with Berry Fruit Complex, murumuru seed and shea butter, according to the brand. It suits dry, flaky lips and anyone building a short night routine that does not ask for ten steps. Check the flavour and size on Amazon before ordering, since options change.",
+    "benefits": [
+      "Overnight leave-on lip mask, Berry",
+      "With murumuru seed and shea butter",
+      "One small final step in a night routine"
+    ],
+    "image": "assets/category-ritual.webp",
+    "best_for": "Dry or flaky lips and a simple bedtime routine, especially in air-conditioned or heated rooms.",
+    "retailer_url": "https://www.amazon.com/dp/B07XXPHQZK?tag=ohhgood0c-20",
+    "status": "published"
+  },
+  {
+    "id": "loccitane-shea-butter-hand-cream",
+    "brand": "L'OCCITANE",
+    "name": "Shea Butter Hand Cream, 1.0 fl oz",
+    "category": "ritual",
+    "description": "A desk-drawer hand cream from our Benable cozy list, in the small 1.0 fl oz tube that fits a bag or keyboard tray. L'Occitane formulates it with 20% organic shea butter and describes it as fast-absorbing and non-greasy, made to nourish and protect dry hands. Massage it into palms, backs of hands, nails and cuticles after washing up or between long typing sessions. If scent matters to you, check the variant on Amazon first, and pick the larger tube if it will live at home.",
+    "benefits": [
+      "20% organic shea butter, per the brand",
+      "Fast-absorbing, non-greasy finish",
+      "Small 1.0 fl oz tube for desk or bag"
+    ],
+    "image": "assets/category-ritual.webp",
+    "best_for": "Dry hands from typing, washing up, or heated indoor air, kept within reach at a desk.",
+    "retailer_url": "https://www.amazon.com/dp/B002U0KUTE?tag=ohhgood0c-20",
+    "status": "published"
+  },
+  {
+    "id": "tree-hut-vanilla-mini-kit",
+    "brand": "Tree Hut",
+    "name": "Vanilla Mini Best Sellers Kit",
+    "category": "cozy",
+    "description": "A travel-size vanilla body care set from our Benable cozy list, with four minis in one box: Shea Sugar Scrub, Foaming Gel Wash, Moisturizing Shave Oil and Fragrance Mist. The scent is warm vanilla bean with sandalwood and coconut cream notes, according to Tree Hut. It works as a small shower reset at home, a gym or travel kit, or a way to try the range before buying full sizes. Check the exact contents and sizes on Amazon, since gift sets are revised often.",
+    "benefits": [
+      "Four vanilla minis: scrub, gel wash, shave oil, mist",
+      "Travel-friendly sizes",
+      "Try the range before full sizes"
+    ],
+    "image": "assets/category-cozy.webp",
+    "best_for": "A cozy shower reset, travel bag, or small gift for someone who likes warm vanilla scents.",
+    "retailer_url": "https://www.amazon.com/dp/B0FS2BDQK3?tag=ohhgood0c-20",
+    "status": "published"
   }
 ]
