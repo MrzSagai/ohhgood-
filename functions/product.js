@@ -6,6 +6,7 @@ export async function onRequest(context) {
   if (url.pathname === "/product" || url.pathname === "/product/") {
     const id = url.searchParams.get("id");
 
+    if (!id) return Response.redirect(new URL("/", url).toString(), 301);
     if (id && /^[a-z0-9-]+$/.test(id)) {
       return Response.redirect(
         new URL("/product/" + encodeURIComponent(id), url).toString(),
