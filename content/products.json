@@ -621,7 +621,30 @@
     "image": "assets/wemonakaik-live-monstera.webp",
     "status": "published",
     "best_for": "Bright, indirect-light corners and a first statement houseplant with split leaves.",
-    "retailer_url": "https://www.amazon.com/dp/B07TJGDF2Q?tag=ohhgood0c-20"
+    "retailer_url": "https://www.amazon.com/dp/B07TJGDF2Q?tag=ohhgood0c-20",
+    "seo_title": "Monstera Corner Plant: Live Monstera Deliciosa",
+    "seo_description": "Starting a monstera corner? See the light, drainage and watering checks for a live Monstera deliciosa, and when faux is the honest choice.",
+    "how_to": [
+      "Choose a bright corner with indirect light before the plant arrives.",
+      "Use a pot with drainage and check the soil before watering.",
+      "Give a shipped plant a few days to settle before judging it."
+    ],
+    "who_for": "Bright, indirect-light corners and a first statement houseplant with split leaves.",
+    "who_skip": "Dark corners or long trips away, where an artificial monstera needs no light or watering.",
+    "check_before": [
+      "Check the listing for pot size and plant height.",
+      "Plan a spot with window light before it arrives."
+    ],
+    "faq": [
+      {
+        "q": "What light does a monstera corner need?",
+        "a": "Bright, indirect light suits a live monstera. A dark corner is better served by a faux plant."
+      },
+      {
+        "q": "How often should you water it?",
+        "a": "Check the soil first and keep a consistent rhythm rather than watering by a strict calendar."
+      }
+    ]
   },
   {
     "id": "artificial-monstera-plant",
@@ -829,7 +852,30 @@
     "image": "assets/jall-wake-up-light.webp",
     "status": "published",
     "best_for": "Dark winter mornings, windowless bedrooms, and anyone whose phone alarm starts the day with a jolt.",
-    "retailer_url": "https://www.amazon.com/dp/B081CHLF46?tag=ohhgood0c-20"
+    "retailer_url": "https://www.amazon.com/dp/B081CHLF46?tag=ohhgood0c-20",
+    "seo_title": "Slow Wake Up: JALL Sunrise Alarm Clock and Light",
+    "seo_description": "Want a slow wake up instead of a phone buzzer? See how the JALL sunrise light, dual alarms, radio and bedside lamp work, and its limits.",
+    "how_to": [
+      "Set the weekday and weekend alarms separately if your schedule changes.",
+      "Let the light brighten gradually before the sound starts.",
+      "Use the dimmable light as a bedside lamp or nightlight in the evening."
+    ],
+    "who_for": "Dark winter mornings, windowless bedrooms, and anyone whose phone alarm starts the day with a jolt.",
+    "who_skip": "Anyone expecting a medical light-therapy device, because the honest use here is a kinder alarm and lamp.",
+    "check_before": [
+      "It needs to stay plugged in, so check outlet space by the bed.",
+      "Check the listing for brightness, color, sound and radio options."
+    ],
+    "faq": [
+      {
+        "q": "Does a sunrise alarm wake you slowly?",
+        "a": "The room brightens gradually before the alarm, so waking can feel less abrupt than a sudden phone buzzer. Results vary by person."
+      },
+      {
+        "q": "Can it replace a bedside lamp?",
+        "a": "It doubles as a dimmable bedside lamp and nightlight, with dual alarms, snooze, FM radio and natural sounds."
+      }
+    ]
   },
   {
     "id": "zenso-matcha-whisk-set",
@@ -845,7 +891,30 @@
     "image": "assets/zenso-matcha-whisk-set.webp",
     "status": "published",
     "best_for": "Matcha beginners who want the full ritual in one box instead of assembling tools piece by piece.",
-    "retailer_url": "https://www.amazon.com/dp/B0FQV5JZQW?tag=ohhgood0c-20"
+    "retailer_url": "https://www.amazon.com/dp/B0FQV5JZQW?tag=ohhgood0c-20",
+    "seo_title": "ZENSO Matcha Set: 8-Piece Whisk Set for Beginners",
+    "seo_description": "Looking for a matcha set with bowl, whisk, sifter and scoop in one box? See what the 8-piece ZENSO set includes and who should skip bamboo.",
+    "how_to": [
+      "Warm the ceramic bowl, then sift the matcha so it does not clump.",
+      "Whisk in a quick W motion until a fine foam forms.",
+      "Rinse the bamboo whisk by hand and rest it on its holder so the tines keep their shape."
+    ],
+    "who_for": "Matcha beginners who want the full ritual in one box instead of assembling tools piece by piece.",
+    "who_skip": "Anyone who wants dishwasher-safe tools, because a bamboo whisk is hand-wash only and eventually wears.",
+    "check_before": [
+      "Check the current listing for exactly which eight pieces are included.",
+      "Plan hand-washing and dry storage for the bamboo whisk."
+    ],
+    "faq": [
+      {
+        "q": "What is in the ZENSO matcha set?",
+        "a": "The description lists a handmade ceramic bowl, purple bamboo whisk with holder, sifter, bamboo scoop with holder, tea cloth, and spoon. Check the listing before buying."
+      },
+      {
+        "q": "Why sift matcha first?",
+        "a": "Sifting helps the powder whisk smoothly instead of clumping, then a quick W motion builds the foam."
+      }
+    ]
   },
   {
     "id": "hario-v60-starter-set",
